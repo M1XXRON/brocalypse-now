@@ -1,0 +1,4888 @@
+{
+ "schema": "sound-effects/1",
+ "title": "BROCALYPSE NOW — Location 1 Hi-Bit SFX",
+ "sounds": [
+  {
+   "id": "wpn_mg_shot",
+   "category": "impact",
+   "notes": "Rambro M60 heavy machine gun: sharp transient crack, mechanical bolt click, punchy low thump and crisp gunpowder snap.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 0.009,
+     "env": [
+      [
+       0,
+       1,
+       "db"
+      ],
+      [
+       0.009,
+       0
+      ]
+     ],
+     "gain_db": -1.0,
+     "filter": {
+      "type": "highpass",
+      "cutoff": 3600,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "sine"
+     },
+     "start": 0.001,
+     "length": 0.085,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.085,
+       0
+      ]
+     ],
+     "gain_db": -1.5,
+     "pitch": [
+      [
+       0,
+       240,
+       "exp"
+      ],
+      [
+       0.045,
+       58
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.002,
+     "length": 0.115,
+     "env": {
+      "attack": 0.001,
+      "hold": 0.012,
+      "decay": 0.102,
+      "curve": "db"
+     },
+     "gain_db": -2.0,
+     "filter": {
+      "type": "bandpass",
+      "cutoff": [
+       [
+        0.0,
+        2600
+       ],
+       [
+        0.11,
+        780
+       ]
+      ],
+      "q": 1.0
+     }
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 45,
+      "hardness": 0.92,
+      "detune_cents": 25,
+      "modes": 5
+     },
+     "start": 0.003,
+     "length": 0.055,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.0385,
+       1,
+       "cos"
+      ],
+      [
+       0.055,
+       0
+      ]
+     ],
+     "gain_db": -12.0,
+     "pitch": 980
+    },
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 2.3,
+      "index": [
+       [
+        0.0,
+        4.0
+       ],
+       [
+        0.065,
+        0.3
+       ]
+      ]
+     },
+     "start": 0.0,
+     "length": 0.065,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.001,
+       1,
+       "db"
+      ],
+      [
+       0.065,
+       0
+      ]
+     ],
+     "gain_db": -8.0,
+     "pitch": [
+      [
+       0.0,
+       320
+      ],
+      [
+       0.065,
+       95
+      ]
+     ]
+    }
+   ],
+   "chain": {
+    "saturation": {
+     "drive": 0.42,
+     "mix": 0.65
+    }
+   },
+   "variants": 3,
+   "vary": {
+    "pitch_cents": 65,
+    "cutoff_cents": 120,
+    "gain_db": 0.8
+   },
+   "trim_db": -1.0
+  },
+  {
+   "id": "wpn_shotgun",
+   "category": "impact",
+   "notes": "Ash Brolliams 12-gauge boomstick: massive blast crack, chest-rattling low boom, wide fiery roar and metallic pump clack.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 0.012,
+     "env": [
+      [
+       0,
+       1,
+       "db"
+      ],
+      [
+       0.012,
+       0
+      ]
+     ],
+     "filter": {
+      "type": "highpass",
+      "cutoff": 3200,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "sine"
+     },
+     "start": 0.0,
+     "length": 0.22,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.22,
+       0
+      ]
+     ],
+     "gain_db": 1.0,
+     "pitch": [
+      [
+       0,
+       175,
+       "exp"
+      ],
+      [
+       0.09,
+       36
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "pink"
+     },
+     "start": 0.003,
+     "length": 0.3,
+     "env": {
+      "attack": 0.002,
+      "hold": 0.025,
+      "decay": 0.273,
+      "curve": "db"
+     },
+     "gain_db": -1.0,
+     "filter": {
+      "type": "lowpass",
+      "cutoff": [
+       [
+        0.0,
+        5200
+       ],
+       [
+        0.08,
+        1800
+       ],
+       [
+        0.3,
+        380
+       ]
+      ],
+      "q": 0.8
+     }
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "brown"
+     },
+     "start": 0.005,
+     "length": 0.34,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.004,
+       1,
+       "db"
+      ],
+      [
+       0.34,
+       0
+      ]
+     ],
+     "gain_db": -5.0,
+     "filter": {
+      "type": "lowpass",
+      "cutoff": 160,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 55,
+      "hardness": 0.9,
+      "detune_cents": 20,
+      "modes": 5
+     },
+     "start": 0.24,
+     "length": 0.06,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.041999999999999996,
+       1,
+       "cos"
+      ],
+      [
+       0.06,
+       0
+      ]
+     ],
+     "gain_db": -15.0,
+     "pitch": 1450
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.24,
+     "length": 0.006,
+     "env": [
+      [
+       0,
+       1,
+       "db"
+      ],
+      [
+       0.006,
+       0
+      ]
+     ],
+     "gain_db": -13.0,
+     "filter": {
+      "type": "highpass",
+      "cutoff": 3400,
+      "q": 0.7071
+     }
+    }
+   ],
+   "chain": {
+    "saturation": {
+     "drive": 0.55,
+     "mix": 0.72
+    },
+    "room": {
+     "size": 1.0,
+     "decay": 0.52,
+     "mix": 0.16
+    }
+   },
+   "variants": 3,
+   "vary": {
+    "pitch_cents": 45,
+    "cutoff_cents": 90,
+    "gain_db": 0.8
+   },
+   "trim_db": 1.0
+  },
+  {
+   "id": "wpn_bazooka",
+   "category": "impact",
+   "notes": "Commando Bro Bazooka launch: hollow tube thump followed by fierce rocket propellant whoosh.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 0.012,
+     "env": [
+      [
+       0,
+       1,
+       "db"
+      ],
+      [
+       0.012,
+       0
+      ]
+     ],
+     "gain_db": -4.0,
+     "filter": {
+      "type": "highpass",
+      "cutoff": 1800,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "sine"
+     },
+     "start": 0.0,
+     "length": 0.24,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.24,
+       0
+      ]
+     ],
+     "gain_db": 0.5,
+     "pitch": [
+      [
+       0,
+       145,
+       "exp"
+      ],
+      [
+       0.11,
+       42
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 1.5,
+      "index": [
+       [
+        0.0,
+        3.2
+       ],
+       [
+        0.2,
+        0.4
+       ]
+      ]
+     },
+     "start": 0.005,
+     "length": 0.2,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.004,
+       1,
+       "db"
+      ],
+      [
+       0.2,
+       0
+      ]
+     ],
+     "gain_db": -7.0,
+     "pitch": [
+      [
+       0.0,
+       210
+      ],
+      [
+       0.2,
+       72
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "pink"
+     },
+     "start": 0.015,
+     "length": 0.44,
+     "env": [
+      [
+       0,
+       0,
+       "cos"
+      ],
+      [
+       0.0968,
+       1,
+       "cos"
+      ],
+      [
+       0.44,
+       0
+      ]
+     ],
+     "gain_db": -1.5,
+     "filter": {
+      "type": "bandpass",
+      "cutoff": [
+       [
+        0,
+        320,
+        "exp"
+       ],
+       [
+        0.0968,
+        2600,
+        "exp"
+       ],
+       [
+        0.44,
+        320
+       ]
+      ],
+      "q": 1.2
+     }
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "brown"
+     },
+     "start": 0.01,
+     "length": 0.46,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.015,
+       1,
+       "db"
+      ],
+      [
+       0.46,
+       0
+      ]
+     ],
+     "gain_db": -5.0,
+     "filter": {
+      "type": "lowpass",
+      "cutoff": 210,
+      "q": 0.7071
+     }
+    }
+   ],
+   "chain": {
+    "saturation": {
+     "drive": 0.45,
+     "mix": 0.6
+    }
+   },
+   "variants": 3,
+   "vary": {
+    "pitch_cents": 50,
+    "cutoff_cents": 100,
+    "gain_db": 0.8
+   },
+   "trim_db": 0.5
+  },
+  {
+   "id": "wpn_mini_rocket",
+   "category": "scifi",
+   "notes": "Commando Bro homing mini-rocket volley: tight snappy launch pop and high whistling jet trail.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 0.007,
+     "env": [
+      [
+       0,
+       1,
+       "db"
+      ],
+      [
+       0.007,
+       0
+      ]
+     ],
+     "gain_db": -2.0,
+     "filter": {
+      "type": "highpass",
+      "cutoff": 3800,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "sine"
+     },
+     "start": 0.0,
+     "length": 0.09,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.09,
+       0
+      ]
+     ],
+     "gain_db": -4.0,
+     "pitch": [
+      [
+       0,
+       280,
+       "exp"
+      ],
+      [
+       0.04,
+       90
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 1.35,
+      "index": [
+       [
+        0.0,
+        2.5
+       ],
+       [
+        0.22,
+        0.4
+       ]
+      ]
+     },
+     "start": 0.005,
+     "length": 0.22,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.005,
+       1,
+       "db"
+      ],
+      [
+       0.22,
+       0
+      ]
+     ],
+     "gain_db": -5.0,
+     "pitch": [
+      [
+       0.0,
+       980
+      ],
+      [
+       0.07,
+       1650
+      ],
+      [
+       0.22,
+       620
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.01,
+     "length": 0.24,
+     "env": [
+      [
+       0,
+       0,
+       "cos"
+      ],
+      [
+       0.08399999999999999,
+       1,
+       "cos"
+      ],
+      [
+       0.24,
+       0
+      ]
+     ],
+     "gain_db": -3.0,
+     "filter": {
+      "type": "bandpass",
+      "cutoff": [
+       [
+        0,
+        900,
+        "exp"
+       ],
+       [
+        0.08399999999999999,
+        4600,
+        "exp"
+       ],
+       [
+        0.24,
+        900
+       ]
+      ],
+      "q": 1.6
+     }
+    }
+   ],
+   "chain": {
+    "saturation": {
+     "drive": 0.35,
+     "mix": 0.5
+    }
+   },
+   "variants": 3,
+   "vary": {
+    "pitch_cents": 90,
+    "cutoff_cents": 120,
+    "gain_db": 1.0
+   },
+   "trim_db": -1.0
+  },
+  {
+   "id": "wpn_sniper",
+   "category": "impact",
+   "notes": "Snibro .50 cal armor-piercing rifle: supersonic whip crack, metallic breech ring and thunderous echoing boom.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 0.008,
+     "env": [
+      [
+       0,
+       1,
+       "db"
+      ],
+      [
+       0.008,
+       0
+      ]
+     ],
+     "gain_db": 1.0,
+     "filter": {
+      "type": "highpass",
+      "cutoff": 5200,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "sine"
+     },
+     "start": 0.0,
+     "length": 0.16,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.16,
+       0
+      ]
+     ],
+     "gain_db": 0.5,
+     "pitch": [
+      [
+       0,
+       320,
+       "exp"
+      ],
+      [
+       0.055,
+       48
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 2.76,
+      "index": [
+       [
+        0.0,
+        5.5
+       ],
+       [
+        0.24,
+        0.2
+       ]
+      ]
+     },
+     "start": 0.002,
+     "length": 0.24,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.001,
+       1,
+       "db"
+      ],
+      [
+       0.24,
+       0
+      ]
+     ],
+     "gain_db": -4.5,
+     "pitch": [
+      [
+       0.0,
+       1400
+      ],
+      [
+       0.05,
+       420
+      ],
+      [
+       0.24,
+       160
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.002,
+     "length": 0.36,
+     "env": {
+      "attack": 0.001,
+      "hold": 0.015,
+      "decay": 0.344,
+      "curve": "db"
+     },
+     "gain_db": -1.5,
+     "filter": {
+      "type": "lowpass",
+      "cutoff": [
+       [
+        0.0,
+        7500
+       ],
+       [
+        0.07,
+        2200
+       ],
+       [
+        0.36,
+        420
+       ]
+      ],
+      "q": 0.9
+     }
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 240,
+      "hardness": 0.95,
+      "detune_cents": 18,
+      "modes": 5
+     },
+     "start": 0.004,
+     "length": 0.18,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.126,
+       1,
+       "cos"
+      ],
+      [
+       0.18,
+       0
+      ]
+     ],
+     "gain_db": -14.0,
+     "pitch": 2100
+    }
+   ],
+   "chain": {
+    "saturation": {
+     "drive": 0.48,
+     "mix": 0.65
+    },
+    "room": {
+     "size": 1.6,
+     "decay": 0.85,
+     "mix": 0.22
+    }
+   },
+   "variants": 3,
+   "vary": {
+    "pitch_cents": 35,
+    "cutoff_cents": 80,
+    "gain_db": 0.6
+   },
+   "trim_db": 1.5
+  },
+  {
+   "id": "wpn_katana",
+   "category": "foley",
+   "notes": "The Brode razor katana slash: fast air-cutting blade whoosh with cold steel shimmer.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 0.2,
+     "env": [
+      [
+       0,
+       0,
+       "cos"
+      ],
+      [
+       0.084,
+       1,
+       "cos"
+      ],
+      [
+       0.2,
+       0
+      ]
+     ],
+     "gain_db": -1.0,
+     "filter": {
+      "type": "bandpass",
+      "cutoff": [
+       [
+        0,
+        550,
+        "exp"
+       ],
+       [
+        0.084,
+        4800,
+        "exp"
+       ],
+       [
+        0.2,
+        550
+       ]
+      ],
+      "q": 1.8
+     }
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 320,
+      "hardness": 0.9,
+      "detune_cents": 12,
+      "modes": 6
+     },
+     "start": 0.015,
+     "length": 0.17,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.119,
+       1,
+       "cos"
+      ],
+      [
+       0.17,
+       0
+      ]
+     ],
+     "gain_db": -11.0,
+     "pitch": 1680
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "sine"
+     },
+     "start": 0.01,
+     "length": 0.14,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.012,
+       1,
+       "db"
+      ],
+      [
+       0.14,
+       0
+      ]
+     ],
+     "gain_db": -15.0,
+     "pitch": [
+      [
+       0.0,
+       2900
+      ],
+      [
+       0.06,
+       4600
+      ],
+      [
+       0.14,
+       1900
+      ]
+     ]
+    }
+   ],
+   "variants": 3,
+   "vary": {
+    "pitch_cents": 80,
+    "time_pct": 8,
+    "gain_db": 0.8
+   },
+   "trim_db": -1.5
+  },
+  {
+   "id": "wpn_katana_deflect",
+   "category": "impact",
+   "notes": "The Brode katana bullet deflect: iconic ringing steel clash and hot spark zing.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 0.006,
+     "env": [
+      [
+       0,
+       1,
+       "db"
+      ],
+      [
+       0.006,
+       0
+      ]
+     ],
+     "filter": {
+      "type": "highpass",
+      "cutoff": 5600,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 680,
+      "hardness": 0.98,
+      "detune_cents": 22,
+      "modes": 8
+     },
+     "start": 0.0,
+     "length": 0.34,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.238,
+       1,
+       "cos"
+      ],
+      [
+       0.34,
+       0
+      ]
+     ],
+     "gain_db": -1.0,
+     "pitch": 1520
+    },
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 2.41,
+      "index": [
+       [
+        0.0,
+        5.0
+       ],
+       [
+        0.08,
+        0.8
+       ],
+       [
+        0.24,
+        0.1
+       ]
+      ]
+     },
+     "start": 0.0,
+     "length": 0.24,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.001,
+       1,
+       "db"
+      ],
+      [
+       0.24,
+       0
+      ]
+     ],
+     "gain_db": -5.0,
+     "pitch": [
+      [
+       0.0,
+       3400
+      ],
+      [
+       0.24,
+       2950
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "sine"
+     },
+     "start": 0.0,
+     "length": 0.05,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.05,
+       0
+      ]
+     ],
+     "gain_db": -9.0,
+     "pitch": [
+      [
+       0,
+       420,
+       "exp"
+      ],
+      [
+       0.025,
+       140
+      ]
+     ]
+    }
+   ],
+   "chain": {
+    "room": {
+     "size": 0.9,
+     "decay": 0.55,
+     "mix": 0.14
+    }
+   },
+   "variants": 3,
+   "vary": {
+    "pitch_cents": 110,
+    "gain_db": 0.8
+   },
+   "trim_db": 0.5
+  },
+  {
+   "id": "wpn_knife_throw",
+   "category": "foley",
+   "notes": "Tactical throwing knife / melee swipe: compact rapid blade zip.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 0.14,
+     "env": [
+      [
+       0,
+       0,
+       "cos"
+      ],
+      [
+       0.049,
+       1,
+       "cos"
+      ],
+      [
+       0.14,
+       0
+      ]
+     ],
+     "gain_db": -1.5,
+     "filter": {
+      "type": "bandpass",
+      "cutoff": [
+       [
+        0,
+        950,
+        "exp"
+       ],
+       [
+        0.049,
+        4200,
+        "exp"
+       ],
+       [
+        0.14,
+        950
+       ]
+      ],
+      "q": 2.0
+     }
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 190,
+      "hardness": 0.88,
+      "detune_cents": 15,
+      "modes": 4
+     },
+     "start": 0.0,
+     "length": 0.09,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.063,
+       1,
+       "cos"
+      ],
+      [
+       0.09,
+       0
+      ]
+     ],
+     "gain_db": -13.0,
+     "pitch": 2400
+    }
+   ],
+   "variants": 3,
+   "vary": {
+    "pitch_cents": 95,
+    "time_pct": 8,
+    "gain_db": 0.8
+   },
+   "trim_db": -2.5
+  },
+  {
+   "id": "wpn_grenade_bounce",
+   "category": "impact",
+   "notes": "Grenade / dynamite clink bouncing off rock or steel floor.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 0.005,
+     "env": [
+      [
+       0,
+       1,
+       "db"
+      ],
+      [
+       0.005,
+       0
+      ]
+     ],
+     "gain_db": -4.0,
+     "filter": {
+      "type": "highpass",
+      "cutoff": 3600,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 210,
+      "hardness": 0.92,
+      "detune_cents": 30,
+      "modes": 6
+     },
+     "start": 0.0,
+     "length": 0.13,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.091,
+       1,
+       "cos"
+      ],
+      [
+       0.13,
+       0
+      ]
+     ],
+     "gain_db": -2.0,
+     "pitch": 940
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "sine"
+     },
+     "start": 0.0,
+     "length": 0.045,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.045,
+       0
+      ]
+     ],
+     "gain_db": -10.0,
+     "pitch": [
+      [
+       0,
+       260,
+       "exp"
+      ],
+      [
+       0.02,
+       110
+      ]
+     ]
+    }
+   ],
+   "variants": 3,
+   "vary": {
+    "pitch_cents": 140,
+    "gain_db": 1.2
+   },
+   "trim_db": -3.0
+  },
+  {
+   "id": "wpn_molotov_smash",
+   "category": "impact",
+   "notes": "Ash Molotov bottle shatter followed by instant napalm whoosh ignition.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 0.007,
+     "env": [
+      [
+       0,
+       1,
+       "db"
+      ],
+      [
+       0.007,
+       0
+      ]
+     ],
+     "gain_db": -1.0,
+     "filter": {
+      "type": "highpass",
+      "cutoff": 5800,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 360,
+      "hardness": 0.98,
+      "detune_cents": 48,
+      "modes": 10
+     },
+     "start": 0.0,
+     "length": 0.24,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.16799999999999998,
+       1,
+       "cos"
+      ],
+      [
+       0.24,
+       0
+      ]
+     ],
+     "gain_db": -2.0,
+     "pitch": 2450
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 290,
+      "hardness": 0.95,
+      "detune_cents": 55,
+      "modes": 8
+     },
+     "start": 0.022,
+     "length": 0.19,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.13299999999999998,
+       1,
+       "cos"
+      ],
+      [
+       0.19,
+       0
+      ]
+     ],
+     "gain_db": -5.5,
+     "pitch": 3650
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 240,
+      "hardness": 0.92,
+      "detune_cents": 65,
+      "modes": 6
+     },
+     "start": 0.05,
+     "length": 0.16,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.11199999999999999,
+       1,
+       "cos"
+      ],
+      [
+       0.16,
+       0
+      ]
+     ],
+     "gain_db": -8.0,
+     "pitch": 4400
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "pink"
+     },
+     "start": 0.025,
+     "length": 0.48,
+     "env": [
+      [
+       0,
+       0,
+       "cos"
+      ],
+      [
+       0.12,
+       1,
+       "cos"
+      ],
+      [
+       0.48,
+       0
+      ]
+     ],
+     "gain_db": -1.0,
+     "filter": {
+      "type": "bandpass",
+      "cutoff": [
+       [
+        0,
+        260,
+        "exp"
+       ],
+       [
+        0.12,
+        2200,
+        "exp"
+       ],
+       [
+        0.48,
+        260
+       ]
+      ],
+      "q": 1.1
+     }
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "brown"
+     },
+     "start": 0.03,
+     "length": 0.5,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.02,
+       1,
+       "db"
+      ],
+      [
+       0.5,
+       0
+      ]
+     ],
+     "gain_db": -5.5,
+     "filter": {
+      "type": "lowpass",
+      "cutoff": 190,
+      "q": 0.7071
+     }
+    }
+   ],
+   "crackle": true,
+   "variants": 2,
+   "vary": {
+    "pitch_cents": 70,
+    "gain_db": 0.8
+   },
+   "trim_db": 0.0
+  },
+  {
+   "id": "wpn_turkey_gobble",
+   "category": "voice",
+   "notes": "MacBrover Bomb Turkey decoy: frantic comical turkey gobble + armed C4 countdown beep.",
+   "layers": [
+    {
+     "source": {
+      "type": "call",
+      "voice": "bomb_turkey",
+      "call": "alert"
+     },
+     "start": 0.0,
+     "gain_db": -1.0
+    },
+    {
+     "source": {
+      "type": "chip",
+      "wave": "pulse",
+      "step_hz": 60.0,
+      "duty": 0.5
+     },
+     "start": 0.32,
+     "length": 0.08,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.002,
+       1,
+       "db"
+      ],
+      [
+       0.08,
+       0
+      ]
+     ],
+     "gain_db": -7.0,
+     "pitch": 1760
+    }
+   ],
+   "variants": 2,
+   "vary": {
+    "pitch_cents": 75,
+    "time_pct": 8,
+    "gain_db": 0.8
+   },
+   "trim_db": -1.0
+  },
+  {
+   "id": "wpn_airstrike_whistle",
+   "category": "scifi",
+   "notes": "Snibro Airstrike incoming bomb whistle dropping fast from the jungle sky.",
+   "layers": [
+    {
+     "source": {
+      "type": "osc",
+      "wave": "sine"
+     },
+     "start": 0.0,
+     "length": 0.9,
+     "env": {
+      "attack": 0.08,
+      "hold": 0.62,
+      "decay": 0.2,
+      "curve": "cos"
+     },
+     "gain_db": -2.0,
+     "vibrato": {
+      "rate_hz": 14,
+      "depth_cents": 22
+     },
+     "pitch": [
+      [
+       0.0,
+       2150
+      ],
+      [
+       0.55,
+       1180
+      ],
+      [
+       0.9,
+       310
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 2.0,
+      "index": [
+       [
+        0.0,
+        0.6
+       ],
+       [
+        0.9,
+        1.8
+       ]
+      ]
+     },
+     "start": 0.0,
+     "length": 0.9,
+     "env": {
+      "attack": 0.12,
+      "hold": 0.58,
+      "decay": 0.2
+     },
+     "gain_db": -10.0,
+     "pitch": [
+      [
+       0.0,
+       1075
+      ],
+      [
+       0.9,
+       155
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "wind",
+      "band_hz": 550,
+      "turbulence": 0.45,
+      "gust_hz": 1.8
+     },
+     "start": 0.0,
+     "length": 0.92,
+     "env": {
+      "attack": 0.1,
+      "hold": 0.62,
+      "decay": 0.2
+     },
+     "gain_db": -8.0
+    }
+   ],
+   "variants": 1,
+   "trim_db": -1.0
+  },
+  {
+   "id": "exp_small",
+   "category": "impact",
+   "notes": "Small arcade blast (grenade, dynamite, rocket): snappy explosion punch, fiery burst and crisp sub-thump.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 0.012,
+     "env": [
+      [
+       0,
+       1,
+       "db"
+      ],
+      [
+       0.012,
+       0
+      ]
+     ],
+     "gain_db": 0.5,
+     "filter": {
+      "type": "highpass",
+      "cutoff": 3200,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "sine"
+     },
+     "start": 0.0,
+     "length": 0.34,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.34,
+       0
+      ]
+     ],
+     "gain_db": 1.5,
+     "pitch": [
+      [
+       0,
+       145,
+       "exp"
+      ],
+      [
+       0.12,
+       32
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "pink"
+     },
+     "start": 0.004,
+     "length": 0.56,
+     "env": {
+      "attack": 0.003,
+      "hold": 0.04,
+      "decay": 0.517,
+      "curve": "db"
+     },
+     "gain_db": -0.5,
+     "filter": {
+      "type": "lowpass",
+      "cutoff": [
+       [
+        0.0,
+        4400
+       ],
+       [
+        0.12,
+        1200
+       ],
+       [
+        0.56,
+        220
+       ]
+      ],
+      "q": 0.85
+     }
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "brown"
+     },
+     "start": 0.01,
+     "length": 0.62,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.01,
+       1,
+       "db"
+      ],
+      [
+       0.62,
+       0
+      ]
+     ],
+     "gain_db": -3.0,
+     "filter": {
+      "type": "lowpass",
+      "cutoff": 140,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 1.73,
+      "index": [
+       [
+        0.0,
+        5.0
+       ],
+       [
+        0.22,
+        0.4
+       ]
+      ]
+     },
+     "start": 0.0,
+     "length": 0.22,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.22,
+       0
+      ]
+     ],
+     "gain_db": -7.0,
+     "pitch": [
+      [
+       0.0,
+       190
+      ],
+      [
+       0.22,
+       42
+      ]
+     ]
+    }
+   ],
+   "chain": {
+    "saturation": {
+     "drive": 0.58,
+     "mix": 0.72
+    },
+    "room": {
+     "size": 1.3,
+     "decay": 0.65,
+     "mix": 0.18
+    }
+   },
+   "variants": 3,
+   "vary": {
+    "pitch_cents": 55,
+    "cutoff_cents": 100,
+    "gain_db": 0.8
+   },
+   "trim_db": 1.5
+  },
+  {
+   "id": "exp_heavy",
+   "category": "impact",
+   "notes": "Massive Broforce chain explosion (red barrel, propane, airstrike, radar core): huge sub-drop, roaring fireball and flying debris.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 0.016,
+     "env": [
+      [
+       0,
+       1,
+       "db"
+      ],
+      [
+       0.016,
+       0
+      ]
+     ],
+     "gain_db": 1.5,
+     "filter": {
+      "type": "highpass",
+      "cutoff": 2800,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "sine"
+     },
+     "start": 0.0,
+     "length": 0.62,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.62,
+       0
+      ]
+     ],
+     "gain_db": 2.5,
+     "pitch": [
+      [
+       0,
+       118,
+       "exp"
+      ],
+      [
+       0.22,
+       24
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "pink"
+     },
+     "start": 0.005,
+     "length": 1.1,
+     "env": {
+      "attack": 0.004,
+      "hold": 0.1,
+      "decay": 0.996,
+      "curve": "db"
+     },
+     "filter": {
+      "type": "lowpass",
+      "cutoff": [
+       [
+        0.0,
+        5200
+       ],
+       [
+        0.18,
+        1300
+       ],
+       [
+        0.6,
+        420
+       ],
+       [
+        1.1,
+        140
+       ]
+      ],
+      "q": 0.9
+     }
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "brown"
+     },
+     "start": 0.015,
+     "length": 1.2,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.015,
+       1,
+       "db"
+      ],
+      [
+       1.2,
+       0
+      ]
+     ],
+     "gain_db": -1.0,
+     "filter": {
+      "type": "lowpass",
+      "cutoff": 115,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 1.41,
+      "index": [
+       [
+        0.0,
+        6.0
+       ],
+       [
+        0.42,
+        0.5
+       ]
+      ]
+     },
+     "start": 0.0,
+     "length": 0.42,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.005,
+       1,
+       "db"
+      ],
+      [
+       0.42,
+       0
+      ]
+     ],
+     "gain_db": -5.0,
+     "pitch": [
+      [
+       0.0,
+       150
+      ],
+      [
+       0.42,
+       32
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 45,
+      "hardness": 0.85,
+      "detune_cents": 40,
+      "modes": 5
+     },
+     "start": 0.14,
+     "length": 0.2,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.13999999999999999,
+       1,
+       "cos"
+      ],
+      [
+       0.2,
+       0
+      ]
+     ],
+     "gain_db": -12.0,
+     "pitch": 420
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 38,
+      "hardness": 0.8,
+      "detune_cents": 50,
+      "modes": 4
+     },
+     "start": 0.29,
+     "length": 0.18,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.126,
+       1,
+       "cos"
+      ],
+      [
+       0.18,
+       0
+      ]
+     ],
+     "gain_db": -14.0,
+     "pitch": 610
+    }
+   ],
+   "chain": {
+    "saturation": {
+     "drive": 0.68,
+     "mix": 0.78
+    },
+    "room": {
+     "size": 2.0,
+     "decay": 1.1,
+     "mix": 0.24
+    }
+   },
+   "crackle": true,
+   "variants": 3,
+   "vary": {
+    "pitch_cents": 45,
+    "cutoff_cents": 90,
+    "gain_db": 0.7
+   },
+   "trim_db": 2.5
+  },
+  {
+   "id": "tile_dirt_break",
+   "category": "foley",
+   "notes": "Destructible jungle dirt tile crumbling: earthen thump and falling soil clods.",
+   "layers": [
+    {
+     "source": {
+      "type": "osc",
+      "wave": "sine"
+     },
+     "start": 0.0,
+     "length": 0.12,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.12,
+       0
+      ]
+     ],
+     "gain_db": -1.5,
+     "pitch": [
+      [
+       0,
+       140,
+       "exp"
+      ],
+      [
+       0.05,
+       48
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "brown"
+     },
+     "start": 0.0,
+     "length": 0.2,
+     "env": {
+      "attack": 0.003,
+      "hold": 0.02,
+      "decay": 0.177,
+      "curve": "db"
+     },
+     "gain_db": -1.0,
+     "filter": {
+      "type": "bandpass",
+      "cutoff": [
+       [
+        0.0,
+        950
+       ],
+       [
+        0.2,
+        260
+       ]
+      ],
+      "q": 0.9
+     }
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "pink"
+     },
+     "start": 0.02,
+     "length": 0.18,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.004,
+       1,
+       "db"
+      ],
+      [
+       0.18,
+       0
+      ]
+     ],
+     "gain_db": -8.0,
+     "filter": {
+      "type": "bandpass",
+      "cutoff": 1850,
+      "q": 1.5
+     }
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 18,
+      "hardness": 0.6,
+      "detune_cents": 45,
+      "modes": 4
+     },
+     "start": 0.04,
+     "length": 0.08,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.055999999999999994,
+       1,
+       "cos"
+      ],
+      [
+       0.08,
+       0
+      ]
+     ],
+     "gain_db": -13.0,
+     "pitch": 340
+    }
+   ],
+   "crackle": true,
+   "variants": 3,
+   "vary": {
+    "pitch_cents": 90,
+    "cutoff_cents": 140,
+    "gain_db": 1.0
+   },
+   "trim_db": -2.5
+  },
+  {
+   "id": "tile_wood_break",
+   "category": "impact",
+   "notes": "Wooden crate, platform or bridge splintering: crisp dry plank crack and snapping splinters.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 0.009,
+     "env": [
+      [
+       0,
+       1,
+       "db"
+      ],
+      [
+       0.009,
+       0
+      ]
+     ],
+     "gain_db": -1.0,
+     "filter": {
+      "type": "highpass",
+      "cutoff": 2600,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 28,
+      "hardness": 0.82,
+      "detune_cents": 35,
+      "modes": 6
+     },
+     "start": 0.0,
+     "length": 0.14,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.098,
+       1,
+       "cos"
+      ],
+      [
+       0.14,
+       0
+      ]
+     ],
+     "gain_db": -1.0,
+     "pitch": 380
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 24,
+      "hardness": 0.85,
+      "detune_cents": 42,
+      "modes": 5
+     },
+     "start": 0.032,
+     "length": 0.15,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.105,
+       1,
+       "cos"
+      ],
+      [
+       0.15,
+       0
+      ]
+     ],
+     "gain_db": -4.0,
+     "pitch": 590
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 20,
+      "hardness": 0.8,
+      "detune_cents": 50,
+      "modes": 4
+     },
+     "start": 0.075,
+     "length": 0.11,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.077,
+       1,
+       "cos"
+      ],
+      [
+       0.11,
+       0
+      ]
+     ],
+     "gain_db": -8.0,
+     "pitch": 820
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "sine"
+     },
+     "start": 0.0,
+     "length": 0.09,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.09,
+       0
+      ]
+     ],
+     "gain_db": -6.0,
+     "pitch": [
+      [
+       0,
+       180,
+       "exp"
+      ],
+      [
+       0.04,
+       68
+      ]
+     ]
+    }
+   ],
+   "crackle": true,
+   "variants": 3,
+   "vary": {
+    "pitch_cents": 85,
+    "gain_db": 1.0
+   },
+   "trim_db": -1.5
+  },
+  {
+   "id": "tile_brick_break",
+   "category": "impact",
+   "notes": "Brick wall / stone bunker shattering: heavy masonry smash and tumbling rubble.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 0.011,
+     "env": [
+      [
+       0,
+       1,
+       "db"
+      ],
+      [
+       0.011,
+       0
+      ]
+     ],
+     "filter": {
+      "type": "highpass",
+      "cutoff": 2200,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "sine"
+     },
+     "start": 0.0,
+     "length": 0.16,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.16,
+       0
+      ]
+     ],
+     "gain_db": -1.0,
+     "pitch": [
+      [
+       0,
+       165,
+       "exp"
+      ],
+      [
+       0.07,
+       45
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 45,
+      "hardness": 0.88,
+      "detune_cents": 40,
+      "modes": 6
+     },
+     "start": 0.0,
+     "length": 0.18,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.126,
+       1,
+       "cos"
+      ],
+      [
+       0.18,
+       0
+      ]
+     ],
+     "gain_db": -2.5,
+     "pitch": 460
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 38,
+      "hardness": 0.85,
+      "detune_cents": 52,
+      "modes": 5
+     },
+     "start": 0.055,
+     "length": 0.15,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.105,
+       1,
+       "cos"
+      ],
+      [
+       0.15,
+       0
+      ]
+     ],
+     "gain_db": -6.5,
+     "pitch": 740
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 34,
+      "hardness": 0.82,
+      "detune_cents": 58,
+      "modes": 5
+     },
+     "start": 0.115,
+     "length": 0.14,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.098,
+       1,
+       "cos"
+      ],
+      [
+       0.14,
+       0
+      ]
+     ],
+     "gain_db": -9.5,
+     "pitch": 580
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "pink"
+     },
+     "start": 0.01,
+     "length": 0.28,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.005,
+       1,
+       "db"
+      ],
+      [
+       0.28,
+       0
+      ]
+     ],
+     "gain_db": -4.0,
+     "filter": {
+      "type": "bandpass",
+      "cutoff": [
+       [
+        0.0,
+        1600
+       ],
+       [
+        0.28,
+        420
+       ]
+      ],
+      "q": 1.0
+     }
+    }
+   ],
+   "crackle": true,
+   "variants": 3,
+   "vary": {
+    "pitch_cents": 80,
+    "cutoff_cents": 120,
+    "gain_db": 1.0
+   },
+   "trim_db": -1.0
+  },
+  {
+   "id": "hit_steel_ricochet",
+   "category": "impact",
+   "notes": "Bullet ricocheting off indestructible steel plate: sharp metallic ping and 80s action whine.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 0.005,
+     "env": [
+      [
+       0,
+       1,
+       "db"
+      ],
+      [
+       0.005,
+       0
+      ]
+     ],
+     "gain_db": -1.5,
+     "filter": {
+      "type": "highpass",
+      "cutoff": 5200,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 420,
+      "hardness": 0.96,
+      "detune_cents": 25,
+      "modes": 6
+     },
+     "start": 0.0,
+     "length": 0.2,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.13999999999999999,
+       1,
+       "cos"
+      ],
+      [
+       0.2,
+       0
+      ]
+     ],
+     "gain_db": -3.0,
+     "pitch": 1920
+    },
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 1.8,
+      "index": [
+       [
+        0.0,
+        3.5
+       ],
+       [
+        0.22,
+        0.3
+       ]
+      ]
+     },
+     "start": 0.006,
+     "length": 0.22,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.002,
+       1,
+       "db"
+      ],
+      [
+       0.22,
+       0
+      ]
+     ],
+     "gain_db": -3.5,
+     "pitch": [
+      [
+       0.0,
+       2650
+      ],
+      [
+       0.09,
+       1480
+      ],
+      [
+       0.22,
+       820
+      ]
+     ]
+    }
+   ],
+   "variants": 3,
+   "vary": {
+    "pitch_cents": 160,
+    "gain_db": 1.0
+   },
+   "trim_db": -1.5
+  },
+  {
+   "id": "hit_flesh",
+   "category": "impact",
+   "notes": "Arcade flesh hit / gib splat: punchy meaty thump and wet crunchy snap.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 0.007,
+     "env": [
+      [
+       0,
+       1,
+       "db"
+      ],
+      [
+       0.007,
+       0
+      ]
+     ],
+     "gain_db": -3.5,
+     "filter": {
+      "type": "highpass",
+      "cutoff": 1900,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "sine"
+     },
+     "start": 0.0,
+     "length": 0.085,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.085,
+       0
+      ]
+     ],
+     "gain_db": -1.0,
+     "pitch": [
+      [
+       0,
+       210,
+       "exp"
+      ],
+      [
+       0.04,
+       68
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "pink"
+     },
+     "start": 0.003,
+     "length": 0.11,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.002,
+       1,
+       "db"
+      ],
+      [
+       0.11,
+       0
+      ]
+     ],
+     "gain_db": -2.5,
+     "filter": {
+      "type": "bandpass",
+      "cutoff": [
+       [
+        0.0,
+        1300
+       ],
+       [
+        0.11,
+        420
+       ]
+      ],
+      "q": 1.6
+     }
+    }
+   ],
+   "chain": {
+    "saturation": {
+     "drive": 0.38,
+     "mix": 0.55
+    }
+   },
+   "variants": 3,
+   "vary": {
+    "pitch_cents": 95,
+    "cutoff_cents": 140,
+    "gain_db": 1.0
+   },
+   "trim_db": -2.0
+  },
+  {
+   "id": "prop_boulder_crash",
+   "category": "impact",
+   "notes": "Heavy jungle boulder slamming down and crushing tiles/enemies.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 0.015,
+     "env": [
+      [
+       0,
+       1,
+       "db"
+      ],
+      [
+       0.015,
+       0
+      ]
+     ],
+     "filter": {
+      "type": "highpass",
+      "cutoff": 1600,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "sine"
+     },
+     "start": 0.0,
+     "length": 0.45,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.45,
+       0
+      ]
+     ],
+     "gain_db": 2.0,
+     "pitch": [
+      [
+       0,
+       105,
+       "exp"
+      ],
+      [
+       0.16,
+       26
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "brown"
+     },
+     "start": 0.0,
+     "length": 0.65,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.008,
+       1,
+       "db"
+      ],
+      [
+       0.65,
+       0
+      ]
+     ],
+     "gain_db": -1.5,
+     "filter": {
+      "type": "lowpass",
+      "cutoff": 130,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 42,
+      "hardness": 0.82,
+      "detune_cents": 48,
+      "modes": 6
+     },
+     "start": 0.02,
+     "length": 0.24,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.16799999999999998,
+       1,
+       "cos"
+      ],
+      [
+       0.24,
+       0
+      ]
+     ],
+     "gain_db": -5.0,
+     "pitch": 310
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 32,
+      "hardness": 0.78,
+      "detune_cents": 55,
+      "modes": 5
+     },
+     "start": 0.11,
+     "length": 0.18,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.126,
+       1,
+       "cos"
+      ],
+      [
+       0.18,
+       0
+      ]
+     ],
+     "gain_db": -10.0,
+     "pitch": 520
+    }
+   ],
+   "chain": {
+    "saturation": {
+     "drive": 0.5,
+     "mix": 0.65
+    }
+   },
+   "crackle": true,
+   "variants": 2,
+   "vary": {
+    "pitch_cents": 50,
+    "gain_db": 0.8
+   },
+   "trim_db": 1.0
+  },
+  {
+   "id": "prop_cage_break",
+   "category": "impact",
+   "notes": "POW cage iron bars busting open + heroic 80s arcade rescue brass chime.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 0.008,
+     "env": [
+      [
+       0,
+       1,
+       "db"
+      ],
+      [
+       0.008,
+       0
+      ]
+     ],
+     "gain_db": -1.0,
+     "filter": {
+      "type": "highpass",
+      "cutoff": 4200,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 420,
+      "hardness": 0.94,
+      "detune_cents": 28,
+      "modes": 7
+     },
+     "start": 0.0,
+     "length": 0.28,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.196,
+       1,
+       "cos"
+      ],
+      [
+       0.28,
+       0
+      ]
+     ],
+     "gain_db": -3.0,
+     "pitch": 860
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 380,
+      "hardness": 0.92,
+      "detune_cents": 34,
+      "modes": 6
+     },
+     "start": 0.045,
+     "length": 0.24,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.16799999999999998,
+       1,
+       "cos"
+      ],
+      [
+       0.24,
+       0
+      ]
+     ],
+     "gain_db": -6.0,
+     "pitch": 1280
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "sine"
+     },
+     "start": 0.0,
+     "length": 0.14,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.14,
+       0
+      ]
+     ],
+     "gain_db": -4.0,
+     "pitch": [
+      [
+       0,
+       180,
+       "exp"
+      ],
+      [
+       0.06,
+       58
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 1.0,
+      "index": [
+       [
+        0.0,
+        2.8
+       ],
+       [
+        0.14,
+        1.0
+       ]
+      ]
+     },
+     "start": 0.06,
+     "length": 0.14,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.005,
+       1,
+       "db"
+      ],
+      [
+       0.14,
+       0
+      ]
+     ],
+     "gain_db": -5.0,
+     "pitch": 523.25
+    },
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 1.0,
+      "index": [
+       [
+        0.0,
+        2.8
+       ],
+       [
+        0.14,
+        1.0
+       ]
+      ]
+     },
+     "start": 0.17,
+     "length": 0.14,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.005,
+       1,
+       "db"
+      ],
+      [
+       0.14,
+       0
+      ]
+     ],
+     "gain_db": -4.5,
+     "pitch": 659.25
+    },
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 1.0,
+      "index": [
+       [
+        0.0,
+        3.2
+       ],
+       [
+        0.34,
+        0.8
+       ]
+      ]
+     },
+     "start": 0.28,
+     "length": 0.34,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.006,
+       1,
+       "db"
+      ],
+      [
+       0.34,
+       0
+      ]
+     ],
+     "gain_db": -3.5,
+     "pitch": 783.99
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "saw"
+     },
+     "start": 0.28,
+     "length": 0.34,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.008,
+       1,
+       "db"
+      ],
+      [
+       0.34,
+       0
+      ]
+     ],
+     "gain_db": -8.0,
+     "filter": {
+      "type": "lowpass",
+      "cutoff": 1800,
+      "q": 0.7071
+     },
+     "pitch": 392.0
+    }
+   ],
+   "variants": 1,
+   "trim_db": 0.5
+  },
+  {
+   "id": "loop_chopper_rotor",
+   "category": "ambience",
+   "notes": "Evacuation Huey helicopter rotor seamless loop: heavy rhythmic blade slap, deep engine throb and turbine whine.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "brown"
+     },
+     "start": 0.0,
+     "length": 2.4,
+     "gain_db": -1.5,
+     "filter": {
+      "type": "lowpass",
+      "cutoff": 260,
+      "q": 1.1
+     },
+     "tremolo": {
+      "rate_hz": 10.0,
+      "depth": 0.85
+     }
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "pink"
+     },
+     "start": 0.0,
+     "length": 2.4,
+     "gain_db": -2.0,
+     "filter": {
+      "type": "bandpass",
+      "cutoff": 680,
+      "q": 1.3
+     },
+     "tremolo": {
+      "rate_hz": 10.0,
+      "depth": 0.8
+     }
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "saw"
+     },
+     "start": 0.0,
+     "length": 2.4,
+     "gain_db": -10.0,
+     "filter": {
+      "type": "bandpass",
+      "cutoff": 820,
+      "q": 2.2
+     },
+     "tremolo": {
+      "rate_hz": 2.5,
+      "depth": 0.14
+     },
+     "pitch": 380.0
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "triangle"
+     },
+     "start": 0.0,
+     "length": 2.4,
+     "gain_db": -6.5,
+     "filter": {
+      "type": "lowpass",
+      "cutoff": 160,
+      "q": 0.7071
+     },
+     "tremolo": {
+      "rate_hz": 10.0,
+      "depth": 0.45
+     },
+     "pitch": 55.0
+    }
+   ],
+   "chain": {
+    "saturation": {
+     "drive": 0.42,
+     "mix": 0.55
+    }
+   },
+   "use": "loop",
+   "loop": {
+    "seconds": 2.4
+   },
+   "style": false,
+   "variants": 1,
+   "trim_db": -5.0
+  },
+  {
+   "id": "loop_radar_hum",
+   "category": "scifi",
+   "notes": "Jungle Radar Core objective seamless loop: menacing 60Hz power generator hum with rotating radar sweep ping.",
+   "layers": [
+    {
+     "source": {
+      "type": "osc",
+      "wave": "saw"
+     },
+     "start": 0.0,
+     "length": 3.0,
+     "gain_db": -7.5,
+     "filter": {
+      "type": "lowpass",
+      "cutoff": 180,
+      "q": 0.7071
+     },
+     "pitch": 60.0
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "pulse",
+      "duty": 0.35
+     },
+     "start": 0.0,
+     "length": 3.0,
+     "gain_db": -13.0,
+     "filter": {
+      "type": "lowpass",
+      "cutoff": 260,
+      "q": 0.7071
+     },
+     "tremolo": {
+      "rate_hz": 2.0,
+      "depth": 0.25
+     },
+     "pitch": 120.0
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "brown"
+     },
+     "start": 0.0,
+     "length": 3.0,
+     "gain_db": -14.0,
+     "filter": {
+      "type": "bandpass",
+      "cutoff": 240,
+      "q": 1.8
+     }
+    },
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 2.0,
+      "index": [
+       [
+        0.0,
+        1.8
+       ],
+       [
+        0.42,
+        0.2
+       ]
+      ]
+     },
+     "start": 0.15,
+     "length": 0.42,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.008,
+       1,
+       "db"
+      ],
+      [
+       0.42,
+       0
+      ]
+     ],
+     "gain_db": 1.0,
+     "pitch": [
+      [
+       0.0,
+       1320
+      ],
+      [
+       0.42,
+       1260
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 2.0,
+      "index": [
+       [
+        0.0,
+        1.8
+       ],
+       [
+        0.42,
+        0.2
+       ]
+      ]
+     },
+     "start": 1.65,
+     "length": 0.42,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.008,
+       1,
+       "db"
+      ],
+      [
+       0.42,
+       0
+      ]
+     ],
+     "gain_db": 1.0,
+     "pitch": [
+      [
+       0.0,
+       1320
+      ],
+      [
+       0.42,
+       1260
+      ]
+     ]
+    }
+   ],
+   "chain": {
+    "saturation": {
+     "drive": 0.28,
+     "mix": 0.4
+    }
+   },
+   "use": "loop",
+   "loop": {
+    "seconds": 3.0
+   },
+   "style": false,
+   "variants": 1,
+   "trim_db": -6.0
+  },
+  {
+   "id": "loop_chainsaw",
+   "category": "foley",
+   "notes": "Ash Brolliams snarling 2-stroke chainsaw seamless loop: aggressive buzzing motor + metallic chain rasp.",
+   "layers": [
+    {
+     "source": {
+      "type": "osc",
+      "wave": "saw"
+     },
+     "start": 0.0,
+     "length": 1.6,
+     "gain_db": -1.0,
+     "filter": {
+      "type": "bandpass",
+      "cutoff": 480,
+      "q": 1.2
+     },
+     "vibrato": {
+      "rate_hz": 5.0,
+      "depth_cents": 65
+     },
+     "tremolo": {
+      "rate_hz": 25.0,
+      "depth": 0.38
+     },
+     "pitch": 85.0
+    },
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 1.5,
+      "index": 3.2
+     },
+     "start": 0.0,
+     "length": 1.6,
+     "gain_db": -4.5,
+     "filter": {
+      "type": "bandpass",
+      "cutoff": 1150,
+      "q": 1.1
+     },
+     "pitch": 170.0,
+     "vibrato": {
+      "rate_hz": 5.0,
+      "depth_cents": 65
+     }
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 1.6,
+     "gain_db": -7.5,
+     "filter": {
+      "type": "bandpass",
+      "cutoff": 2800,
+      "q": 1.4
+     },
+     "tremolo": {
+      "rate_hz": 25.0,
+      "depth": 0.45
+     }
+    }
+   ],
+   "chain": {
+    "saturation": {
+     "drive": 0.72,
+     "mix": 0.8
+    }
+   },
+   "use": "loop",
+   "loop": {
+    "seconds": 1.6
+   },
+   "style": false,
+   "variants": 1,
+   "trim_db": -5.0
+  },
+  {
+   "id": "loop_propane_hiss",
+   "category": "foley",
+   "notes": "Spinning flying propane rocket seamless loop: pressurized gas jet whistle and roaring flame tail.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 1.8,
+     "gain_db": -2.5,
+     "filter": {
+      "type": "bandpass",
+      "cutoff": 3400,
+      "q": 2.2
+     },
+     "tremolo": {
+      "rate_hz": 5.0,
+      "depth": 0.22
+     }
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "pink"
+     },
+     "start": 0.0,
+     "length": 1.8,
+     "gain_db": -3.0,
+     "filter": {
+      "type": "bandpass",
+      "cutoff": 950,
+      "q": 1.0
+     },
+     "tremolo": {
+      "rate_hz": 10.0,
+      "depth": 0.28
+     }
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "sine"
+     },
+     "start": 0.0,
+     "length": 1.8,
+     "gain_db": -15.0,
+     "vibrato": {
+      "rate_hz": 5.0,
+      "depth_cents": 45
+     },
+     "pitch": 1620.0
+    }
+   ],
+   "use": "loop",
+   "loop": {
+    "seconds": 1.8
+   },
+   "style": false,
+   "variants": 1,
+   "trim_db": -6.0
+  },
+  {
+   "id": "tech_turret_turn",
+   "category": "scifi",
+   "notes": "Heavy bunker turret servo whir and mechanical lock-on click.",
+   "layers": [
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 2.0,
+      "index": 1.8
+     },
+     "start": 0.0,
+     "length": 0.2,
+     "env": {
+      "attack": 0.015,
+      "hold": 0.13,
+      "decay": 0.055
+     },
+     "gain_db": -4.0,
+     "filter": {
+      "type": "bandpass",
+      "cutoff": 950,
+      "q": 1.4
+     },
+     "pitch": [
+      [
+       0.0,
+       290
+      ],
+      [
+       0.16,
+       480
+      ],
+      [
+       0.2,
+       440
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.18,
+     "length": 0.006,
+     "env": [
+      [
+       0,
+       1,
+       "db"
+      ],
+      [
+       0.006,
+       0
+      ]
+     ],
+     "gain_db": -3.0,
+     "filter": {
+      "type": "highpass",
+      "cutoff": 3800,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 95,
+      "hardness": 0.92,
+      "detune_cents": 20,
+      "modes": 5
+     },
+     "start": 0.18,
+     "length": 0.07,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.049,
+       1,
+       "cos"
+      ],
+      [
+       0.07,
+       0
+      ]
+     ],
+     "gain_db": -6.0,
+     "pitch": 1320
+    }
+   ],
+   "variants": 2,
+   "vary": {
+    "pitch_cents": 65,
+    "gain_db": 0.8
+   },
+   "trim_db": -2.5
+  },
+  {
+   "id": "tech_turret_fire",
+   "category": "impact",
+   "notes": "Heavy bunker twin-barrel autocannon shot: deeper, heavier mechanical thud than M60 with steel housing clang.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 0.01,
+     "env": [
+      [
+       0,
+       1,
+       "db"
+      ],
+      [
+       0.01,
+       0
+      ]
+     ],
+     "filter": {
+      "type": "highpass",
+      "cutoff": 2800,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "sine"
+     },
+     "start": 0.0,
+     "length": 0.14,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.14,
+       0
+      ]
+     ],
+     "gain_db": 1.0,
+     "pitch": [
+      [
+       0,
+       160,
+       "exp"
+      ],
+      [
+       0.06,
+       40
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "pink"
+     },
+     "start": 0.002,
+     "length": 0.17,
+     "env": {
+      "attack": 0.001,
+      "hold": 0.018,
+      "decay": 0.151,
+      "curve": "db"
+     },
+     "gain_db": -1.5,
+     "filter": {
+      "type": "lowpass",
+      "cutoff": [
+       [
+        0.0,
+        3400
+       ],
+       [
+        0.17,
+        460
+       ]
+      ],
+      "q": 0.9
+     }
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 140,
+      "hardness": 0.9,
+      "detune_cents": 25,
+      "modes": 6
+     },
+     "start": 0.002,
+     "length": 0.1,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.06999999999999999,
+       1,
+       "cos"
+      ],
+      [
+       0.1,
+       0
+      ]
+     ],
+     "gain_db": -8.0,
+     "pitch": 620
+    }
+   ],
+   "chain": {
+    "saturation": {
+     "drive": 0.52,
+     "mix": 0.7
+    }
+   },
+   "variants": 3,
+   "vary": {
+    "pitch_cents": 50,
+    "cutoff_cents": 90,
+    "gain_db": 0.8
+   },
+   "trim_db": 0.0
+  },
+  {
+   "id": "tech_sniper_charge",
+   "category": "scifi",
+   "notes": "Enemy laser sniper targeting lock-on whine rising to final lock beep.",
+   "layers": [
+    {
+     "source": {
+      "type": "osc",
+      "wave": "sine"
+     },
+     "start": 0.0,
+     "length": 0.62,
+     "env": {
+      "attack": 0.04,
+      "hold": 0.5,
+      "decay": 0.08
+     },
+     "gain_db": -4.0,
+     "tremolo": {
+      "rate_hz": 18,
+      "depth": 0.35
+     },
+     "pitch": [
+      [
+       0.0,
+       620
+      ],
+      [
+       0.55,
+       1980
+      ],
+      [
+       0.62,
+       2400
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 1.5,
+      "index": 1.5
+     },
+     "start": 0.56,
+     "length": 0.12,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.12,
+       0
+      ]
+     ],
+     "gain_db": -2.0,
+     "pitch": 2640
+    }
+   ],
+   "style": false,
+   "variants": 1,
+   "trim_db": -2.5
+  },
+  {
+   "id": "enemy_dog_bark",
+   "category": "voice",
+   "notes": "Military Doberman attack dog double sharp bark and aggressive snarl.",
+   "layers": [
+    {
+     "source": {
+      "type": "voice",
+      "voice": "attack_dog",
+      "syllables": [
+       "ra",
+       ",",
+       "wa"
+      ],
+      "notes": [
+       5,
+       8
+      ]
+     },
+     "start": 0.0,
+     "gain_db": 0.0
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "sine"
+     },
+     "start": 0.01,
+     "length": 0.08,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.08,
+       0
+      ]
+     ],
+     "gain_db": -6.0,
+     "pitch": [
+      [
+       0,
+       240,
+       "exp"
+      ],
+      [
+       0.04,
+       110
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "sine"
+     },
+     "start": 0.22,
+     "length": 0.09,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.09,
+       0
+      ]
+     ],
+     "gain_db": -5.0,
+     "pitch": [
+      [
+       0,
+       260,
+       "exp"
+      ],
+      [
+       0.04,
+       115
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "pink"
+     },
+     "start": 0.01,
+     "length": 0.11,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.01,
+       1,
+       "db"
+      ],
+      [
+       0.11,
+       0
+      ]
+     ],
+     "gain_db": -9.0,
+     "filter": {
+      "type": "bandpass",
+      "cutoff": 1100,
+      "q": 1.6
+     }
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "pink"
+     },
+     "start": 0.22,
+     "length": 0.12,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.01,
+       1,
+       "db"
+      ],
+      [
+       0.12,
+       0
+      ]
+     ],
+     "gain_db": -8.0,
+     "filter": {
+      "type": "bandpass",
+      "cutoff": 1250,
+      "q": 1.5
+     }
+    }
+   ],
+   "chain": {
+    "saturation": {
+     "drive": 0.42,
+     "mix": 0.55
+    }
+   },
+   "variants": 3,
+   "vary": {
+    "pitch_cents": 120,
+    "time_pct": 10,
+    "gain_db": 1.0
+   },
+   "trim_db": -0.5
+  },
+  {
+   "id": "ui_menu_move",
+   "category": "ui",
+   "notes": "Tactile military steel menu cursor click.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 0.004,
+     "env": [
+      [
+       0,
+       1,
+       "db"
+      ],
+      [
+       0.004,
+       0
+      ]
+     ],
+     "gain_db": -4.0,
+     "filter": {
+      "type": "highpass",
+      "cutoff": 4600,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 1.5,
+      "index": 1.2
+     },
+     "start": 0.0,
+     "length": 0.055,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.001,
+       1,
+       "db"
+      ],
+      [
+       0.055,
+       0
+      ]
+     ],
+     "gain_db": -4.0,
+     "pitch": [
+      [
+       0.0,
+       740
+      ],
+      [
+       0.055,
+       580
+      ]
+     ]
+    }
+   ],
+   "style": false,
+   "variants": 2,
+   "vary": {
+    "pitch_cents": 45,
+    "gain_db": 0.6
+   },
+   "trim_db": -7.5
+  },
+  {
+   "id": "ui_menu_select",
+   "category": "ui",
+   "notes": "Heavy military gun-cock / arcade confirm button.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 0.006,
+     "env": [
+      [
+       0,
+       1,
+       "db"
+      ],
+      [
+       0.006,
+       0
+      ]
+     ],
+     "gain_db": -1.5,
+     "filter": {
+      "type": "highpass",
+      "cutoff": 4200,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "modal",
+      "t_d": 140,
+      "hardness": 0.92,
+      "detune_cents": 15,
+      "modes": 5
+     },
+     "start": 0.0,
+     "length": 0.08,
+     "env": [
+      [
+       0,
+       1,
+       "hold"
+      ],
+      [
+       0.055999999999999994,
+       1,
+       "cos"
+      ],
+      [
+       0.08,
+       0
+      ]
+     ],
+     "gain_db": -5.0,
+     "pitch": 1180
+    },
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 1.0,
+      "index": [
+       [
+        0.0,
+        2.2
+       ],
+       [
+        0.14,
+        0.3
+       ]
+      ]
+     },
+     "start": 0.035,
+     "length": 0.14,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.002,
+       1,
+       "db"
+      ],
+      [
+       0.14,
+       0
+      ]
+     ],
+     "gain_db": -3.0,
+     "pitch": 880
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "triangle"
+     },
+     "start": 0.035,
+     "length": 0.14,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.14,
+       0
+      ]
+     ],
+     "gain_db": -8.0,
+     "pitch": 440
+    }
+   ],
+   "style": false,
+   "variants": 1,
+   "trim_db": -2.0
+  },
+  {
+   "id": "sig_alert_enemy",
+   "category": "ui",
+   "notes": "Classic Metal Gear / Broforce enemy '!' alert sting.",
+   "layers": [
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 1.0,
+      "index": 3.0
+     },
+     "start": 0.0,
+     "length": 0.085,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.002,
+       1,
+       "db"
+      ],
+      [
+       0.085,
+       0
+      ]
+     ],
+     "gain_db": -2.0,
+     "pitch": 622.25
+    },
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 1.0,
+      "index": [
+       [
+        0.0,
+        3.6
+       ],
+       [
+        0.18,
+        0.8
+       ]
+      ]
+     },
+     "start": 0.065,
+     "length": 0.18,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.002,
+       1,
+       "db"
+      ],
+      [
+       0.18,
+       0
+      ]
+     ],
+     "gain_db": -1.0,
+     "pitch": 932.33
+    },
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 0.006,
+     "env": [
+      [
+       0,
+       1,
+       "db"
+      ],
+      [
+       0.006,
+       0
+      ]
+     ],
+     "gain_db": -6.0,
+     "filter": {
+      "type": "highpass",
+      "cutoff": 3400,
+      "q": 0.7071
+     }
+    }
+   ],
+   "style": false,
+   "variants": 2,
+   "vary": {
+    "pitch_cents": 35,
+    "gain_db": 0.6
+   },
+   "trim_db": -1.5
+  },
+  {
+   "id": "sig_checkpoint_flag",
+   "category": "ui",
+   "notes": "Freedom checkpoint flag raised: crisp snap + 4-note heroic 80s arcade brass fanfare.",
+   "layers": [
+    {
+     "source": {
+      "type": "noise",
+      "color": "white"
+     },
+     "start": 0.0,
+     "length": 0.007,
+     "env": [
+      [
+       0,
+       1,
+       "db"
+      ],
+      [
+       0.007,
+       0
+      ]
+     ],
+     "gain_db": -4.0,
+     "filter": {
+      "type": "highpass",
+      "cutoff": 2800,
+      "q": 0.7071
+     }
+    },
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 1.0,
+      "index": 2.6
+     },
+     "start": 0.0,
+     "length": 0.14,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.14,
+       0
+      ]
+     ],
+     "gain_db": -5.0,
+     "pitch": 440.0
+    },
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 1.0,
+      "index": 2.6
+     },
+     "start": 0.12,
+     "length": 0.14,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.14,
+       0
+      ]
+     ],
+     "gain_db": -4.5,
+     "pitch": 554.37
+    },
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 1.0,
+      "index": 2.8
+     },
+     "start": 0.24,
+     "length": 0.14,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.003,
+       1,
+       "db"
+      ],
+      [
+       0.14,
+       0
+      ]
+     ],
+     "gain_db": -4.0,
+     "pitch": 659.25
+    },
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 1.0,
+      "index": [
+       [
+        0.0,
+        3.4
+       ],
+       [
+        0.38,
+        0.8
+       ]
+      ]
+     },
+     "start": 0.36,
+     "length": 0.38,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.004,
+       1,
+       "db"
+      ],
+      [
+       0.38,
+       0
+      ]
+     ],
+     "gain_db": -3.0,
+     "pitch": 880.0
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "saw"
+     },
+     "start": 0.36,
+     "length": 0.38,
+     "env": [
+      [
+       0,
+       0
+      ],
+      [
+       0.006,
+       1,
+       "db"
+      ],
+      [
+       0.38,
+       0
+      ]
+     ],
+     "gain_db": -8.0,
+     "filter": {
+      "type": "lowpass",
+      "cutoff": 1900,
+      "q": 0.7071
+     },
+     "pitch": 440.0
+    }
+   ],
+   "variants": 1,
+   "trim_db": 0.0
+  },
+  {
+   "id": "sig_evac_siren",
+   "category": "scifi",
+   "notes": "Military base evacuation / radar self-destruct klaxon siren.",
+   "layers": [
+    {
+     "source": {
+      "type": "fm",
+      "ratio": 1.5,
+      "index": 2.2
+     },
+     "start": 0.0,
+     "length": 1.15,
+     "env": {
+      "attack": 0.03,
+      "hold": 0.96,
+      "decay": 0.16
+     },
+     "gain_db": -2.0,
+     "filter": {
+      "type": "bandpass",
+      "cutoff": 1150,
+      "q": 1.1
+     },
+     "pitch": [
+      [
+       0.0,
+       520
+      ],
+      [
+       0.28,
+       860
+      ],
+      [
+       0.56,
+       520
+      ],
+      [
+       0.84,
+       860
+      ],
+      [
+       1.15,
+       480
+      ]
+     ]
+    },
+    {
+     "source": {
+      "type": "osc",
+      "wave": "saw"
+     },
+     "start": 0.0,
+     "length": 1.15,
+     "env": {
+      "attack": 0.03,
+      "hold": 0.96,
+      "decay": 0.16
+     },
+     "gain_db": -8.0,
+     "filter": {
+      "type": "lowpass",
+      "cutoff": 900,
+      "q": 0.7071
+     },
+     "pitch": [
+      [
+       0.0,
+       260
+      ],
+      [
+       0.28,
+       430
+      ],
+      [
+       0.56,
+       260
+      ],
+      [
+       0.84,
+       430
+      ],
+      [
+       1.15,
+       240
+      ]
+     ]
+    }
+   ],
+   "chain": {
+    "saturation": {
+     "drive": 0.35,
+     "mix": 0.5
+    }
+   },
+   "variants": 1,
+   "trim_db": -1.0
+  }
+ ],
+ "seed": 1987,
+ "variants": 3,
+ "channels": 1,
+ "style": {
+  "space": {
+   "size": 0.72,
+   "decay": 0.36,
+   "mix": 0.08
+  },
+  "tilt_db": 0.8
+ },
+ "level": {
+  "mode": "match",
+  "ceiling_dbtp": -1.0,
+  "limit_db": 6.0,
+  "target_lufs": -14.0
+ },
+ "voices": {
+  "attack_dog": {
+   "kind": "critter",
+   "size": 1.35,
+   "pitch": 135,
+   "range": 11,
+   "rate": 6.5,
+   "breath": 0.45,
+   "rough": 0.88
+  },
+  "bomb_turkey": {
+   "kind": "critter",
+   "size": 0.55,
+   "pitch": 440,
+   "range": 14,
+   "rate": 11.5,
+   "breath": 0.2,
+   "rough": 0.52
+  }
+ },
+ "flows": [
+  {
+   "name": "M60 burst + hit + dirt break",
+   "sounds": [
+    "wpn_mg_shot",
+    "wpn_mg_shot",
+    "wpn_mg_shot",
+    "hit_flesh",
+    "tile_dirt_break"
+   ],
+   "gap": -0.04
+  },
+  {
+   "name": "Bazooka + Heavy Explosion + Brick",
+   "sounds": [
+    "wpn_bazooka",
+    "exp_heavy",
+    "tile_brick_break"
+   ],
+   "gap": -0.1
+  },
+  {
+   "name": "Katana Deflect + Slash + Flesh",
+   "sounds": [
+    "wpn_katana_deflect",
+    "wpn_katana",
+    "hit_flesh"
+   ],
+   "gap": 0.05
+  },
+  {
+   "name": "UI Move + Select",
+   "sounds": [
+    "ui_menu_move",
+    "ui_menu_move",
+    "ui_menu_select"
+   ],
+   "gap": 0.14
+  }
+ ],
+ "notes": "32-bit Hi-Bit Arcade Punch (Metal Slug / Broforce / Huntdown), layered synthesis without FSD50K."
+}

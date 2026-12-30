@@ -1,0 +1,576 @@
+[
+  {
+    "id": "ann_mission_start",
+    "role": "announcer",
+    "group": "Announcer",
+    "label": "Mission Start",
+    "text": "MOVE YOUR FUCKING ASS! MISSION START! LOCK AND LOAD, MOTHERFUCKERS!",
+    "dur": 4.34,
+    "rms_db": -7.9
+  },
+  {
+    "id": "ann_checkpoint",
+    "role": "announcer",
+    "group": "Announcer",
+    "label": "Checkpoint",
+    "text": "HELL YEAH! CHECKPOINT SECURED! KEEP PUSHING, YOU SONS OF BITCHES!",
+    "dur": 4.16,
+    "rms_db": -8.2
+  },
+  {
+    "id": "ann_bro_rescued",
+    "role": "announcer",
+    "group": "Announcer",
+    "label": "Bro Rescued",
+    "text": "FUCK YEAH! BRO IS FREE! GIVE THAT BASTARD A GUN!",
+    "dur": 3.52,
+    "rms_db": -8.2
+  },
+  {
+    "id": "ann_bro_down",
+    "role": "announcer",
+    "group": "Announcer",
+    "label": "Bro Down",
+    "text": "OH SHIT! BRO DOWN! GODDAMN IT, WE LOST A BRO!",
+    "dur": 3.27,
+    "rms_db": -8.2
+  },
+  {
+    "id": "ann_friendly_fire",
+    "role": "announcer",
+    "group": "Announcer",
+    "label": "Friendly Fire",
+    "text": "WHAT THE FUCK?! FRIENDLY FIRE! WATCH YOUR GODDAMN AIM, ASSHOLE!",
+    "dur": 3.97,
+    "rms_db": -8.2
+  },
+  {
+    "id": "ann_all_bros_down",
+    "role": "announcer",
+    "group": "Announcer",
+    "label": "Mission Failed",
+    "text": "HOLY SHIT! ALL BROS DOWN! WE ARE FUCKED! MISSION FAILED!",
+    "dur": 4.85,
+    "rms_db": -8.6
+  },
+  {
+    "id": "ann_radar_alert",
+    "role": "announcer",
+    "group": "Announcer",
+    "label": "Radar Objective",
+    "text": "BLOW THAT FUCKING RADAR CORE TO KINGDOM COME, MOVE IT!",
+    "dur": 2.96,
+    "rms_db": -7.7
+  },
+  {
+    "id": "ann_chopper_inbound",
+    "role": "announcer",
+    "group": "Announcer",
+    "label": "Evac Chopper",
+    "text": "GET TO THE FUCKING CHOPPER! RUN, YOU MOTHERFUCKERS, GO, GO, GO!",
+    "dur": 3.55,
+    "rms_db": -7.9
+  },
+  {
+    "id": "ann_mission_accomplished",
+    "role": "announcer",
+    "group": "Announcer",
+    "label": "Victory",
+    "text": "FUCK YEAH! MISSION ACCOMPLISHED, YOU MAGNIFICENT BASTARDS!",
+    "dur": 3.74,
+    "rms_db": -7.8
+  },
+  {
+    "id": "ann_double_kill",
+    "role": "announcer",
+    "group": "Announcer",
+    "label": "Double Kill",
+    "text": "DOUBLE KILL! EAT SHIT, MOTHERFUCKERS!",
+    "dur": 2.48,
+    "rms_db": -8.3
+  },
+  {
+    "id": "ann_mega_blast",
+    "role": "announcer",
+    "group": "Announcer",
+    "label": "Brocalypse!",
+    "text": "HOLY MOTHERFUCKING SHIT! BROCALYPSE NOW!",
+    "dur": 2.7,
+    "rms_db": -8.0
+  },
+  {
+    "id": "ann_airstrike",
+    "role": "announcer",
+    "group": "Announcer",
+    "label": "Airstrike",
+    "text": "DANGER CLOSE! AIR STRIKE INCOMING! HIT THE FUCKING DIRT!",
+    "dur": 3.67,
+    "rms_db": -8.1
+  },
+  {
+    "id": "ann_bro_rambro",
+    "role": "announcer",
+    "group": "Announcer",
+    "label": "Callout: Rambro",
+    "text": "RAMBRO! LIGHT THESE BASTARDS UP!",
+    "dur": 2.41,
+    "rms_db": -8.3
+  },
+  {
+    "id": "ann_bro_commando",
+    "role": "announcer",
+    "group": "Announcer",
+    "label": "Callout: Commando",
+    "text": "COMMANDO BRO! BLOW THIS SHIT SKY HIGH!",
+    "dur": 2.71,
+    "rms_db": -8.1
+  },
+  {
+    "id": "ann_bro_brode",
+    "role": "announcer",
+    "group": "Announcer",
+    "label": "Callout: The Brode",
+    "text": "THE BRODE! SLICE THOSE MOTHERFUCKERS!",
+    "dur": 2.47,
+    "rms_db": -8.1
+  },
+  {
+    "id": "ann_bro_macbrover",
+    "role": "announcer",
+    "group": "Announcer",
+    "label": "Callout: MacBrover",
+    "text": "MACBROVER! PLANT THE FUCKING C4!",
+    "dur": 2.46,
+    "rms_db": -8.3
+  },
+  {
+    "id": "ann_bro_ash",
+    "role": "announcer",
+    "group": "Announcer",
+    "label": "Callout: Ash",
+    "text": "ASH BROLLIAMS! START THAT FUCKING SAW!",
+    "dur": 2.59,
+    "rms_db": -8.2
+  },
+  {
+    "id": "ann_bro_snibro",
+    "role": "announcer",
+    "group": "Announcer",
+    "label": "Callout: Snibro",
+    "text": "SNIBRO! BLOW THEIR FUCKING HEADS OFF!",
+    "dur": 2.8,
+    "rms_db": -8.1
+  },
+  {
+    "id": "bro_rambro_taunt",
+    "role": "bro_rambro",
+    "group": "Rambro",
+    "label": "Taunt",
+    "text": "Freedom!",
+    "dur": 0.83,
+    "rms_db": -12.0
+  },
+  {
+    "id": "bro_rambro_special",
+    "role": "bro_rambro",
+    "group": "Rambro",
+    "label": "Special",
+    "text": "Time to bleed, suckers!",
+    "dur": 1.88,
+    "rms_db": -12.0
+  },
+  {
+    "id": "bro_rambro_rescue",
+    "role": "bro_rambro",
+    "group": "Rambro",
+    "label": "Rescue / Spawn",
+    "text": "Time to draw first blood.",
+    "dur": 1.87,
+    "rms_db": -12.1
+  },
+  {
+    "id": "bro_rambro_death",
+    "role": "bro_rambro",
+    "group": "Rambro",
+    "label": "Death",
+    "text": "Nooo! Damn it!",
+    "dur": 1.53,
+    "rms_db": -11.9
+  },
+  {
+    "id": "bro_commando_taunt",
+    "role": "bro_commando",
+    "group": "Commando Bro",
+    "label": "Taunt",
+    "text": "Let off some steam!",
+    "dur": 1.37,
+    "rms_db": -12.0
+  },
+  {
+    "id": "bro_commando_special",
+    "role": "bro_commando",
+    "group": "Commando Bro",
+    "label": "Special",
+    "text": "Say hello to my rockets!",
+    "dur": 1.59,
+    "rms_db": -12.2
+  },
+  {
+    "id": "bro_commando_rescue",
+    "role": "bro_commando",
+    "group": "Commando Bro",
+    "label": "Rescue / Spawn",
+    "text": "I am back!",
+    "dur": 1.06,
+    "rms_db": -12.1
+  },
+  {
+    "id": "bro_commando_death",
+    "role": "bro_commando",
+    "group": "Commando Bro",
+    "label": "Death",
+    "text": "Ugh... I will be back!",
+    "dur": 1.77,
+    "rms_db": -12.1
+  },
+  {
+    "id": "bro_brode_taunt",
+    "role": "bro_sexy",
+    "group": "The Brode",
+    "label": "Taunt",
+    "text": "Taste cold steel, darling.",
+    "dur": 1.86,
+    "rms_db": -12.0
+  },
+  {
+    "id": "bro_brode_special",
+    "role": "bro_sexy",
+    "group": "The Brode",
+    "label": "Special",
+    "text": "Mmm... slice and dice.",
+    "dur": 1.94,
+    "rms_db": -12.0
+  },
+  {
+    "id": "bro_brode_rescue",
+    "role": "bro_sexy",
+    "group": "The Brode",
+    "label": "Rescue / Spawn",
+    "text": "Missed me, boys? Payback time.",
+    "dur": 2.03,
+    "rms_db": -12.0
+  },
+  {
+    "id": "bro_brode_death",
+    "role": "bro_sexy",
+    "group": "The Brode",
+    "label": "Death",
+    "text": "Ahh... not like this...",
+    "dur": 1.92,
+    "rms_db": -12.0
+  },
+  {
+    "id": "bro_macbrover_taunt",
+    "role": "bro_macbrover",
+    "group": "MacBrover",
+    "label": "Taunt",
+    "text": "Boom baby! Freedom!",
+    "dur": 1.42,
+    "rms_db": -12.1
+  },
+  {
+    "id": "bro_macbrover_special",
+    "role": "bro_macbrover",
+    "group": "MacBrover",
+    "label": "Special (Turkey)",
+    "text": "Gobble gobble, boom!",
+    "dur": 1.47,
+    "rms_db": -12.0
+  },
+  {
+    "id": "bro_macbrover_rescue",
+    "role": "bro_macbrover",
+    "group": "MacBrover",
+    "label": "Rescue / Spawn",
+    "text": "Got any duct tape and C4?",
+    "dur": 1.69,
+    "rms_db": -11.9
+  },
+  {
+    "id": "bro_macbrover_death",
+    "role": "bro_macbrover",
+    "group": "MacBrover",
+    "label": "Death",
+    "text": "Whoa! Too much dynamite!",
+    "dur": 1.7,
+    "rms_db": -12.0
+  },
+  {
+    "id": "bro_ash_taunt",
+    "role": "bro_ash",
+    "group": "Ash Brolliams",
+    "label": "Taunt",
+    "text": "Groovy!",
+    "dur": 0.64,
+    "rms_db": -12.0
+  },
+  {
+    "id": "bro_ash_special",
+    "role": "bro_ash",
+    "group": "Ash Brolliams",
+    "label": "Special",
+    "text": "This is my boomstick!",
+    "dur": 1.55,
+    "rms_db": -12.3
+  },
+  {
+    "id": "bro_ash_rescue",
+    "role": "bro_ash",
+    "group": "Ash Brolliams",
+    "label": "Rescue / Spawn",
+    "text": "Hail to the king, baby!",
+    "dur": 1.73,
+    "rms_db": -12.0
+  },
+  {
+    "id": "bro_ash_death",
+    "role": "bro_ash",
+    "group": "Ash Brolliams",
+    "label": "Death",
+    "text": "Nooo! My chainsaw!",
+    "dur": 1.7,
+    "rms_db": -11.9
+  },
+  {
+    "id": "bro_snibro_taunt",
+    "role": "bro_snibro",
+    "group": "Snibro",
+    "label": "Taunt",
+    "text": "One shot, one kill.",
+    "dur": 1.37,
+    "rms_db": -12.1
+  },
+  {
+    "id": "bro_snibro_special",
+    "role": "bro_snibro",
+    "group": "Snibro",
+    "label": "Special",
+    "text": "Rain fire from above!",
+    "dur": 1.49,
+    "rms_db": -12.0
+  },
+  {
+    "id": "bro_snibro_rescue",
+    "role": "bro_snibro",
+    "group": "Snibro",
+    "label": "Rescue / Spawn",
+    "text": "Target acquired.",
+    "dur": 1.0,
+    "rms_db": -12.0
+  },
+  {
+    "id": "bro_snibro_death",
+    "role": "bro_snibro",
+    "group": "Snibro",
+    "label": "Death",
+    "text": "Ugh... scope down!",
+    "dur": 1.6,
+    "rms_db": -12.0
+  },
+  {
+    "id": "en_suspicious_1",
+    "role": "enemy_rad",
+    "group": "Enemies",
+    "label": "Suspicious 1 (?)",
+    "text": "Huh? What was that?",
+    "dur": 1.25,
+    "rms_db": -13.4
+  },
+  {
+    "id": "en_suspicious_2",
+    "role": "enemy_rad",
+    "group": "Enemies",
+    "label": "Suspicious 2 (?)",
+    "text": "Who goes there?",
+    "dur": 0.83,
+    "rms_db": -13.5
+  },
+  {
+    "id": "en_alert_1",
+    "role": "enemy_rad",
+    "group": "Enemies",
+    "label": "Alert 1 (!)",
+    "text": "Hey! Intruder!",
+    "dur": 1.25,
+    "rms_db": -13.4
+  },
+  {
+    "id": "en_alert_2",
+    "role": "enemy_rad",
+    "group": "Enemies",
+    "label": "Alert 2 (!)",
+    "text": "Open fire! Stop them!",
+    "dur": 1.51,
+    "rms_db": -13.3
+  },
+  {
+    "id": "en_heavy_1",
+    "role": "enemy_hvy",
+    "group": "Enemies",
+    "label": "Heavy Gunner 1",
+    "text": "Suppressing fire! Hahaha!",
+    "dur": 1.92,
+    "rms_db": -13.3
+  },
+  {
+    "id": "en_heavy_2",
+    "role": "enemy_hvy",
+    "group": "Enemies",
+    "label": "Heavy Gunner 2",
+    "text": "Eat heavy lead!",
+    "dur": 1.17,
+    "rms_db": -13.4
+  },
+  {
+    "id": "en_fire_1",
+    "role": "enemy_pan",
+    "group": "Enemies",
+    "label": "Fire Panic 1",
+    "text": "I am on fire! Help!",
+    "dur": 1.35,
+    "rms_db": -13.2
+  },
+  {
+    "id": "en_fire_2",
+    "role": "enemy_pan",
+    "group": "Enemies",
+    "label": "Fire Panic 2",
+    "text": "It burns! Aaaah!",
+    "dur": 1.23,
+    "rms_db": -13.2
+  },
+  {
+    "id": "en_fire_3",
+    "role": "enemy_pan",
+    "group": "Enemies",
+    "label": "Fire Panic 3",
+    "text": "Put me out! Put me out!",
+    "dur": 1.34,
+    "rms_db": -13.2
+  },
+  {
+    "id": "en_kami_1",
+    "role": "enemy_kam",
+    "group": "Enemies",
+    "label": "Kamikaze 1",
+    "text": "For the boss! Charge!",
+    "dur": 1.33,
+    "rms_db": -13.2
+  },
+  {
+    "id": "en_kami_2",
+    "role": "enemy_kam",
+    "group": "Enemies",
+    "label": "Kamikaze 2",
+    "text": "Boom time! Catch this!",
+    "dur": 1.28,
+    "rms_db": -13.2
+  },
+  {
+    "id": "en_death_1",
+    "role": "enemy_pan",
+    "group": "Enemies",
+    "label": "Death 1",
+    "text": "Aaaargh!",
+    "dur": 0.28,
+    "rms_db": -13.2
+  },
+  {
+    "id": "en_death_2",
+    "role": "enemy_pan",
+    "group": "Enemies",
+    "label": "Death 2",
+    "text": "Medic! I am hit!",
+    "dur": 1.16,
+    "rms_db": -13.2
+  },
+  {
+    "id": "en_death_3",
+    "role": "enemy_pan",
+    "group": "Enemies",
+    "label": "Death 3",
+    "text": "No! Not my mom!",
+    "dur": 1.33,
+    "rms_db": -13.2
+  },
+  {
+    "id": "ann_boss_guntruck",
+    "role": "announcer",
+    "text": "IRON BOAR GUNTRUCK!",
+    "dur": 1.35,
+    "rms_db": -8.1
+  },
+  {
+    "id": "ann_boss_viper",
+    "role": "announcer",
+    "text": "VIPER WAR CHOPPER!",
+    "dur": 1.3,
+    "rms_db": -8.1
+  },
+  {
+    "id": "ann_boss_tank",
+    "role": "announcer",
+    "text": "IRONCLAD TANK!",
+    "dur": 1.39,
+    "rms_db": -8.3
+  },
+  {
+    "id": "ann_boss_avalanche",
+    "role": "announcer",
+    "text": "GLACIER DRILL MECH AVALANCHE!",
+    "dur": 1.96,
+    "rms_db": -7.7
+  },
+  {
+    "id": "ann_boss_barge",
+    "role": "announcer",
+    "text": "FLAME BARGE DESTROYER!",
+    "dur": 1.77,
+    "rms_db": -7.8
+  },
+  {
+    "id": "ann_boss_gunship",
+    "role": "announcer",
+    "text": "APOCALYPSE GUNSHIP!",
+    "dur": 1.49,
+    "rms_db": -8.4
+  },
+  {
+    "id": "ann_boss_goliath",
+    "role": "announcer",
+    "text": "SIEGE RAIL CANNON GOLIATH!",
+    "dur": 1.64,
+    "rms_db": -7.9
+  },
+  {
+    "id": "ann_boss_omega",
+    "role": "announcer",
+    "text": "OMEGA MECH DREADNOUGHT!",
+    "dur": 1.42,
+    "rms_db": -8.1
+  },
+  {
+    "id": "ann_boss_destroyed",
+    "role": "announcer",
+    "text": "BOSS DESTROYED!",
+    "dur": 1.26,
+    "rms_db": -8.1
+  },
+  {
+    "id": "ann_achievement",
+    "role": "announcer",
+    "text": "ACHIEVEMENT UNLOCKED!",
+    "dur": 1.4,
+    "rms_db": -8.1
+  }
+]

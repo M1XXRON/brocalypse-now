@@ -1,0 +1,56 @@
+# BROCALYPSE NOW — Dual License (MIT Code + All Rights Reserved Assets)
+
+Copyright (c) 2026 Micheilo (M1XXRON)
+
+This repository uses a **dual-licensing model**:
+
+1. **Source Code (`src/`, `tools/`, build & packaging scripts, workflows):** Licensed under the **MIT License** below.
+2. **Game Assets (`assets/`, `docs/screenshots/`, artwork, 2K Hi-Bit sprites, animations, comic panels, music, sound effects, voiceovers, story scripts, and branding):** **All Rights Reserved**.
+
+---
+
+## Part 1: Source Code — MIT License
+
+Applies exclusively to source code files in `src/`, `tools/`, `.github/`, and root build/packaging scripts (`build.sh`, `build.bat`, `package_macos.sh`, `package_windows.ps1`, `package_linux.sh`).
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Part 2: Game Assets & Branding — All Rights Reserved
+
+Applies to all files under `assets/` and `docs/screenshots/`, including but not limited to:
+- 2K Modern Hi-Bit pixel art sprites, character animations, enemies, bosses, tilesets, parallax layers, UI graphics, and comic panels.
+- Original soundtrack (`assets/audio/music/`), sound effects (`assets/audio/sfx/`), and voiceover performances (`assets/audio/vo/`).
+- The name **"BROCALYPSE NOW"**, logos, story lore, and character likenesses.
+
+You **MAY**:
+- Download, compile, and play the game for personal, non-commercial use.
+- Record gameplay videos, livestreams, and reviews with attribution.
+
+You **MAY NOT** (without explicit prior written permission from the copyright holder):
+- Redistribute, re-upload, sell, or publish the game or its assets on commercial storefronts (including Steam, Epic Games Store, itch.io, App Store, Google Play, or consoles).
+- Reuse the sprites, audio, voiceovers, music, or comic panels in other commercial or non-commercial projects.
+
+---
+
+## Third-Party Notices
+
+- **Fonts** in `assets/fonts/` (`Bungee`, `Silkscreen`, `Chakra Petch`) are distributed under the SIL Open Font License (OFL) 1.1.
+- **Raylib** (`vendor:raylib` bundled with the Odin compiler) is licensed under the zlib/libpng license.

@@ -1,0 +1,418 @@
+[
+  {
+    "id": "wpn_mg_shot",
+    "tab": "weapons",
+    "label": "M60 Machine Gun",
+    "desc": "\u041e\u0447\u0435\u0440\u0435\u0434\u044c Rambro (3 \u0432\u0430\u0440\u0438\u0430\u0446\u0438\u0438)",
+    "is_loop": false,
+    "dur": 0.32,
+    "files": [
+      "wpn_mg_shot_01",
+      "wpn_mg_shot_02",
+      "wpn_mg_shot_03"
+    ]
+  },
+  {
+    "id": "wpn_shotgun",
+    "tab": "weapons",
+    "label": "Heavy Shotgun",
+    "desc": "\u0414\u0440\u043e\u0431\u043e\u0432\u0438\u043a Ash + \u043b\u044f\u0437\u0433 \u043f\u043e\u043c\u043f\u044b",
+    "is_loop": false,
+    "dur": 0.68,
+    "files": [
+      "wpn_shotgun_01",
+      "wpn_shotgun_02",
+      "wpn_shotgun_03"
+    ]
+  },
+  {
+    "id": "wpn_bazooka",
+    "tab": "weapons",
+    "label": "Bazooka Launch",
+    "desc": "\u041f\u0443\u0441\u043a \u0440\u0430\u043a\u0435\u0442\u044b Commando Bro",
+    "is_loop": false,
+    "dur": 1.05,
+    "files": [
+      "wpn_bazooka_01",
+      "wpn_bazooka_02",
+      "wpn_bazooka_03"
+    ]
+  },
+  {
+    "id": "wpn_mini_rocket",
+    "tab": "weapons",
+    "label": "Homing Mini-Rocket",
+    "desc": "\u0417\u0430\u043b\u043f \u0441\u0430\u043c\u043e\u043d\u0430\u0432\u043e\u0434\u044f\u0449\u0438\u0445\u0441\u044f \u043c\u0438\u043d\u0438-\u0440\u0430\u043a\u0435\u0442",
+    "is_loop": false,
+    "dur": 0.57,
+    "files": [
+      "wpn_mini_rocket_01",
+      "wpn_mini_rocket_02",
+      "wpn_mini_rocket_03"
+    ]
+  },
+  {
+    "id": "wpn_sniper",
+    "tab": "weapons",
+    "label": ".50 Cal Sniper",
+    "desc": "\u0411\u0440\u043e\u043d\u0435\u0431\u043e\u0439\u043d\u044b\u0439 \u0432\u044b\u0441\u0442\u0440\u0435\u043b Snibro",
+    "is_loop": false,
+    "dur": 0.96,
+    "files": [
+      "wpn_sniper_01",
+      "wpn_sniper_02",
+      "wpn_sniper_03"
+    ]
+  },
+  {
+    "id": "wpn_katana",
+    "tab": "weapons",
+    "label": "Katana Slash",
+    "desc": "\u0412\u0437\u043c\u0430\u0445 \u043a\u043b\u0438\u043d\u043a\u0430 The Brode",
+    "is_loop": false,
+    "dur": 0.22,
+    "files": [
+      "wpn_katana_01",
+      "wpn_katana_02",
+      "wpn_katana_03"
+    ]
+  },
+  {
+    "id": "wpn_katana_deflect",
+    "tab": "weapons",
+    "label": "Katana Deflect",
+    "desc": "\u041e\u0442\u0431\u0438\u0442\u0438\u0435 \u043f\u0443\u043b\u0438 \u0441\u0442\u0430\u043b\u044c\u044e (\u0414\u0417\u0418\u041d\u042c!)",
+    "is_loop": false,
+    "dur": 0.66,
+    "files": [
+      "wpn_katana_deflect_01",
+      "wpn_katana_deflect_02",
+      "wpn_katana_deflect_03"
+    ]
+  },
+  {
+    "id": "wpn_knife_throw",
+    "tab": "weapons",
+    "label": "Throwing Knife",
+    "desc": "\u041c\u0435\u0442\u0430\u0442\u0435\u043b\u044c\u043d\u044b\u0439 \u043d\u043e\u0436 / \u0431\u043b\u0438\u0436\u043d\u0438\u0439 \u0431\u043e\u0439",
+    "is_loop": false,
+    "dur": 0.14,
+    "files": [
+      "wpn_knife_throw_01",
+      "wpn_knife_throw_02",
+      "wpn_knife_throw_03"
+    ]
+  },
+  {
+    "id": "wpn_grenade_bounce",
+    "tab": "weapons",
+    "label": "Grenade Bounce",
+    "desc": "\u041e\u0442\u0441\u043a\u043e\u043a \u0433\u0440\u0430\u043d\u0430\u0442\u044b / \u0434\u0438\u043d\u0430\u043c\u0438\u0442\u0430",
+    "is_loop": false,
+    "dur": 0.12,
+    "files": [
+      "wpn_grenade_bounce_01",
+      "wpn_grenade_bounce_02",
+      "wpn_grenade_bounce_03"
+    ]
+  },
+  {
+    "id": "wpn_molotov_smash",
+    "tab": "weapons",
+    "label": "Molotov Smash",
+    "desc": "\u0417\u0432\u043e\u043d \u0441\u0442\u0435\u043a\u043b\u0430 + \u0432\u0441\u043f\u044b\u0448\u043a\u0430 \u043d\u0430\u043f\u0430\u043b\u043c\u0430",
+    "is_loop": false,
+    "dur": 0.91,
+    "files": [
+      "wpn_molotov_smash_01",
+      "wpn_molotov_smash_02"
+    ]
+  },
+  {
+    "id": "wpn_turkey_gobble",
+    "tab": "weapons",
+    "label": "Bomb Turkey",
+    "desc": "\u0418\u043d\u0434\u0435\u0439\u043a\u0430-\u0431\u043e\u043c\u0431\u0430 MacBrover + C4 \u043f\u0438\u043a",
+    "is_loop": false,
+    "dur": 0.53,
+    "files": [
+      "wpn_turkey_gobble_01",
+      "wpn_turkey_gobble_02"
+    ]
+  },
+  {
+    "id": "wpn_airstrike_whistle",
+    "tab": "weapons",
+    "label": "Airstrike Whistle",
+    "desc": "\u0421\u0432\u0438\u0441\u0442 \u043f\u0430\u0434\u0430\u044e\u0449\u0435\u0439 \u0430\u0432\u0438\u0430\u0431\u043e\u043c\u0431\u044b Snibro",
+    "is_loop": false,
+    "dur": 1.39,
+    "files": [
+      "wpn_airstrike_whistle_01"
+    ]
+  },
+  {
+    "id": "exp_small",
+    "tab": "impacts",
+    "label": "Small Explosion",
+    "desc": "\u0413\u0440\u0430\u043d\u0430\u0442\u0430 / \u0434\u0438\u043d\u0430\u043c\u0438\u0442 / \u0440\u0430\u043a\u0435\u0442\u0430",
+    "is_loop": false,
+    "dur": 0.74,
+    "files": [
+      "exp_small_01",
+      "exp_small_02",
+      "exp_small_03"
+    ]
+  },
+  {
+    "id": "exp_heavy",
+    "tab": "impacts",
+    "label": "Heavy Explosion",
+    "desc": "\u0411\u043e\u0447\u043a\u0430 / \u043f\u0440\u043e\u043f\u0430\u043d / \u0440\u0430\u0434\u0430\u0440 / \u0446\u0435\u043f\u043d\u043e\u0439 \u0432\u0437\u0440\u044b\u0432",
+    "is_loop": false,
+    "dur": 1.34,
+    "files": [
+      "exp_heavy_01",
+      "exp_heavy_02",
+      "exp_heavy_03"
+    ]
+  },
+  {
+    "id": "tile_dirt_break",
+    "tab": "impacts",
+    "label": "Dirt Crumble",
+    "desc": "\u0420\u0430\u0437\u0440\u0443\u0448\u0435\u043d\u0438\u0435 \u0437\u0435\u043c\u043b\u0438 \u0438 \u043a\u043e\u043c\u044c\u0435\u0432",
+    "is_loop": false,
+    "dur": 0.31,
+    "files": [
+      "tile_dirt_break_01",
+      "tile_dirt_break_02",
+      "tile_dirt_break_03"
+    ]
+  },
+  {
+    "id": "tile_wood_break",
+    "tab": "impacts",
+    "label": "Wood Splinter",
+    "desc": "\u041b\u043e\u043c\u043a\u0430 \u0434\u043e\u0441\u043e\u043a, \u043c\u043e\u0441\u0442\u043e\u0432 \u0438 \u044f\u0449\u0438\u043a\u043e\u0432",
+    "is_loop": false,
+    "dur": 0.3,
+    "files": [
+      "tile_wood_break_01",
+      "tile_wood_break_02",
+      "tile_wood_break_03"
+    ]
+  },
+  {
+    "id": "tile_brick_break",
+    "tab": "impacts",
+    "label": "Brick Shatter",
+    "desc": "\u041a\u0440\u0443\u0448\u0435\u043d\u0438\u0435 \u043a\u0438\u0440\u043f\u0438\u0447\u0430 \u0438 \u0431\u0443\u043d\u043a\u0435\u0440\u0430",
+    "is_loop": false,
+    "dur": 0.35,
+    "files": [
+      "tile_brick_break_01",
+      "tile_brick_break_02",
+      "tile_brick_break_03"
+    ]
+  },
+  {
+    "id": "hit_steel_ricochet",
+    "tab": "impacts",
+    "label": "Steel Ricochet",
+    "desc": "\u0420\u0438\u043a\u043e\u0448\u0435\u0442 \u043e\u0442 \u043d\u0435\u0440\u0430\u0437\u0440\u0443\u0448\u0438\u043c\u043e\u0439 \u0441\u0442\u0430\u043b\u0438",
+    "is_loop": false,
+    "dur": 0.28,
+    "files": [
+      "hit_steel_ricochet_01",
+      "hit_steel_ricochet_02",
+      "hit_steel_ricochet_03"
+    ]
+  },
+  {
+    "id": "hit_flesh",
+    "tab": "impacts",
+    "label": "Flesh / Gib Hit",
+    "desc": "\u0421\u043e\u0447\u043d\u043e\u0435 \u043f\u043e\u043f\u0430\u0434\u0430\u043d\u0438\u0435 \u043f\u043e \u0432\u0440\u0430\u0433\u0430\u043c",
+    "is_loop": false,
+    "dur": 0.29,
+    "files": [
+      "hit_flesh_01",
+      "hit_flesh_02",
+      "hit_flesh_03"
+    ]
+  },
+  {
+    "id": "prop_boulder_crash",
+    "tab": "impacts",
+    "label": "Boulder Crash",
+    "desc": "\u041f\u0430\u0434\u0435\u043d\u0438\u0435 \u0438 \u0443\u0434\u0430\u0440 \u0442\u044f\u0436\u0451\u043b\u043e\u0433\u043e \u0432\u0430\u043b\u0443\u043d\u0430",
+    "is_loop": false,
+    "dur": 0.57,
+    "files": [
+      "prop_boulder_crash_01",
+      "prop_boulder_crash_02"
+    ]
+  },
+  {
+    "id": "prop_cage_break",
+    "tab": "impacts",
+    "label": "POW Cage Break",
+    "desc": "\u0412\u0437\u043b\u043e\u043c \u0440\u0435\u0448\u0451\u0442\u043a\u0438 + \u0430\u0440\u043a\u0430\u0434\u043d\u044b\u0439 \u0430\u043a\u043a\u043e\u0440\u0434",
+    "is_loop": false,
+    "dur": 0.59,
+    "files": [
+      "prop_cage_break_01"
+    ]
+  },
+  {
+    "id": "loop_chopper_rotor",
+    "tab": "tech",
+    "label": "Huey Chopper Rotor",
+    "desc": "\u0411\u0435\u0441\u0448\u043e\u0432\u043d\u044b\u0439 \u043b\u0443\u043f \u0432\u0438\u043d\u0442\u043e\u0432 \u0432\u0435\u0440\u0442\u043e\u043b\u0451\u0442\u0430 \u044d\u0432\u0430\u043a\u0443\u0430\u0446\u0438\u0438",
+    "is_loop": true,
+    "dur": 2.4,
+    "files": [
+      "loop_chopper_rotor_01"
+    ]
+  },
+  {
+    "id": "loop_radar_hum",
+    "tab": "tech",
+    "label": "Radar Core Hum",
+    "desc": "\u0411\u0435\u0441\u0448\u043e\u0432\u043d\u044b\u0439 \u043b\u0443\u043f \u0433\u0443\u043b\u0430 + \u043f\u0438\u043d\u0433\u0430 \u0440\u0430\u0434\u0430\u0440\u0430",
+    "is_loop": true,
+    "dur": 3.0,
+    "files": [
+      "loop_radar_hum_01"
+    ]
+  },
+  {
+    "id": "loop_chainsaw",
+    "tab": "tech",
+    "label": "Chainsaw Rev Loop",
+    "desc": "\u0411\u0435\u0441\u0448\u043e\u0432\u043d\u044b\u0439 \u043b\u0443\u043f \u0431\u0435\u043d\u0437\u043e\u043f\u0438\u043b\u044b Ash Brolliams",
+    "is_loop": true,
+    "dur": 1.6,
+    "files": [
+      "loop_chainsaw_01"
+    ]
+  },
+  {
+    "id": "loop_propane_hiss",
+    "tab": "tech",
+    "label": "Propane Rocket Loop",
+    "desc": "\u0411\u0435\u0441\u0448\u043e\u0432\u043d\u044b\u0439 \u043b\u0443\u043f \u043b\u0435\u0442\u044f\u0449\u0435\u0433\u043e \u0431\u0430\u043b\u043b\u043e\u043d\u0430 \u043f\u0440\u043e\u043f\u0430\u043d\u0430",
+    "is_loop": true,
+    "dur": 1.8,
+    "files": [
+      "loop_propane_hiss_01"
+    ]
+  },
+  {
+    "id": "tech_turret_turn",
+    "tab": "tech",
+    "label": "Turret Servo Lock",
+    "desc": "\u0420\u0430\u0437\u0432\u043e\u0440\u043e\u0442 \u0438 \u0437\u0430\u0445\u0432\u0430\u0442 \u0446\u0435\u043b\u0438 \u0442\u0443\u0440\u0435\u043b\u044c\u044e",
+    "is_loop": false,
+    "dur": 0.45,
+    "files": [
+      "tech_turret_turn_01",
+      "tech_turret_turn_02"
+    ]
+  },
+  {
+    "id": "tech_turret_fire",
+    "tab": "tech",
+    "label": "Turret Autocannon",
+    "desc": "\u0422\u044f\u0436\u0451\u043b\u044b\u0439 \u0432\u044b\u0441\u0442\u0440\u0435\u043b \u0431\u0443\u043d\u043a\u0435\u0440\u043d\u043e\u0439 \u0442\u0443\u0440\u0435\u043b\u0438",
+    "is_loop": false,
+    "dur": 0.42,
+    "files": [
+      "tech_turret_fire_01",
+      "tech_turret_fire_02",
+      "tech_turret_fire_03"
+    ]
+  },
+  {
+    "id": "tech_sniper_charge",
+    "tab": "tech",
+    "label": "Sniper Laser Lock",
+    "desc": "\u041d\u0430\u0440\u0430\u0441\u0442\u0430\u044e\u0449\u0438\u0439 \u043f\u0438\u0441\u043a \u043f\u0440\u0438\u0446\u0435\u043b\u0430 \u0441\u043d\u0430\u0439\u043f\u0435\u0440\u0430",
+    "is_loop": false,
+    "dur": 0.67,
+    "files": [
+      "tech_sniper_charge_01"
+    ]
+  },
+  {
+    "id": "enemy_dog_bark",
+    "tab": "tech",
+    "label": "Attack Dog Bark",
+    "desc": "\u0417\u043b\u043e\u0431\u043d\u044b\u0439 \u043b\u0430\u0439/\u0440\u044b\u043a \u0431\u043e\u0435\u0432\u043e\u0433\u043e \u0434\u043e\u0431\u0435\u0440\u043c\u0430\u043d\u0430",
+    "is_loop": false,
+    "dur": 0.92,
+    "files": [
+      "enemy_dog_bark_01",
+      "enemy_dog_bark_02",
+      "enemy_dog_bark_03"
+    ]
+  },
+  {
+    "id": "ui_menu_move",
+    "tab": "ui",
+    "label": "Menu Move",
+    "desc": "\u0421\u0443\u0445\u043e\u0439 \u043c\u0435\u0442\u0430\u043b\u043b\u0438\u0447\u0435\u0441\u043a\u0438\u0439 \u043a\u043b\u0438\u043a \u043a\u0443\u0440\u0441\u043e\u0440\u0430",
+    "is_loop": false,
+    "dur": 0.05,
+    "files": [
+      "ui_menu_move_01",
+      "ui_menu_move_02"
+    ]
+  },
+  {
+    "id": "ui_menu_select",
+    "tab": "ui",
+    "label": "Menu Select",
+    "desc": "\u0417\u0430\u0442\u0432\u043e\u0440 / \u043f\u043e\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043d\u0438\u0435 \u0432 \u043c\u0435\u043d\u044e",
+    "is_loop": false,
+    "dur": 0.16,
+    "files": [
+      "ui_menu_select_01"
+    ]
+  },
+  {
+    "id": "sig_alert_enemy",
+    "tab": "ui",
+    "label": "Enemy '!' Alert",
+    "desc": "\u0410\u0440\u043a\u0430\u0434\u043d\u044b\u0439 \u0441\u0438\u0433\u043d\u0430\u043b \u0442\u0440\u0435\u0432\u043e\u0433\u0438 \u0432\u0440\u0430\u0433\u0430",
+    "is_loop": false,
+    "dur": 0.23,
+    "files": [
+      "sig_alert_enemy_01",
+      "sig_alert_enemy_02"
+    ]
+  },
+  {
+    "id": "sig_checkpoint_flag",
+    "tab": "ui",
+    "label": "Checkpoint Flag",
+    "desc": "\u041f\u043e\u0434\u043d\u044f\u0442\u0438\u0435 \u0444\u043b\u0430\u0433\u0430 + 4-\u043d\u043e\u0442\u043d\u0430\u044f \u0444\u0430\u043d\u0444\u0430\u0440\u0430",
+    "is_loop": false,
+    "dur": 0.71,
+    "files": [
+      "sig_checkpoint_flag_01"
+    ]
+  },
+  {
+    "id": "sig_evac_siren",
+    "tab": "ui",
+    "label": "Evac Klaxon Siren",
+    "desc": "\u0421\u0438\u0440\u0435\u043d\u0430 \u044d\u0432\u0430\u043a\u0443\u0430\u0446\u0438\u0438 / \u0442\u0440\u0435\u0432\u043e\u0433\u0438 \u0431\u0430\u0437\u044b",
+    "is_loop": false,
+    "dur": 1.3,
+    "files": [
+      "sig_evac_siren_01"
+    ]
+  }
+]

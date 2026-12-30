@@ -1,0 +1,1232 @@
+[
+  {
+    "id": "s00_b0",
+    "scene": 0,
+    "beat": 0,
+    "speaker": "Commander",
+    "text": "RED ALERT! CYBORG GENERAL IRONCLAW KIDNAPPED HALF THE BRO SQUAD!",
+    "tts_text": "Red alert! Cyborg General Ironclaw kidnapped half the Bro squad!",
+    "dur": 3.542,
+    "rms_db": -8.13
+  },
+  {
+    "id": "s00_b1",
+    "scene": 0,
+    "beat": 1,
+    "speaker": "General",
+    "text": "MY EVIL CORP WILL HARVEST THEIR PURE TESTOSTERONE DNA FOR CLONES!",
+    "tts_text": "My evil corp will harvest their pure testosterone D-N-A for clones!",
+    "dur": 3.739,
+    "rms_db": -8.13
+  },
+  {
+    "id": "s00_b2",
+    "scene": 0,
+    "beat": 2,
+    "speaker": "Rambro",
+    "text": "TIME TO DEPOSIT SOME LEAD INTO HIS CORPORATE RETIREMENT PLAN!",
+    "tts_text": "Time to deposit some lead into his corporate retirement plan!",
+    "dur": 5.336,
+    "rms_db": -8.88
+  },
+  {
+    "id": "s01_b0",
+    "scene": 1,
+    "beat": 0,
+    "speaker": "Commander",
+    "text": "HEAVY GUARD BOOTHS AHEAD. TRY TO BE SUBTLE, SOLDIER.",
+    "tts_text": "Heavy guard booths ahead. Try to be subtle, soldier.",
+    "dur": 2.856,
+    "rms_db": -7.97
+  },
+  {
+    "id": "s01_b1",
+    "scene": 1,
+    "beat": 1,
+    "speaker": "Commando",
+    "text": "MY BAZOOKA HAS ONLY TWO SETTINGS: LOUD AND SUBTERRANEAN.",
+    "tts_text": "My bazooka has only two settings: loud and subterranean.",
+    "dur": 4.73,
+    "rms_db": -8.55
+  },
+  {
+    "id": "s01_b2",
+    "scene": 1,
+    "beat": 2,
+    "speaker": "Commander",
+    "text": "FAIR ENOUGH. BILL THE PROPERTY DAMAGE TO IRONCLAW.",
+    "tts_text": "Fair enough. Bill the property damage to Ironclaw.",
+    "dur": 2.935,
+    "rms_db": -8.03
+  },
+  {
+    "id": "s02_b0",
+    "scene": 2,
+    "beat": 0,
+    "speaker": "General",
+    "text": "THOSE BAMBOO CAGES ARE CERTIFIED 100% ECO-FRIENDLY PRISONS!",
+    "tts_text": "Those bamboo cages are certified one hundred percent eco-friendly prisons!",
+    "dur": 3.707,
+    "rms_db": -8.07
+  },
+  {
+    "id": "s02_b1",
+    "scene": 2,
+    "beat": 1,
+    "speaker": "Rambro",
+    "text": "COOL. I AM ABOUT TO RECYCLE YOUR ENTIRE VILLAGE INTO SAWDUST.",
+    "tts_text": "Cool. I am about to recycle your entire village into sawdust.",
+    "dur": 5.325,
+    "rms_db": -8.54
+  },
+  {
+    "id": "s02_b2",
+    "scene": 2,
+    "beat": 2,
+    "speaker": "General",
+    "text": "MY HR DEPARTMENT WILL HEAR ABOUT THIS!!",
+    "tts_text": "My H-R department will hear about this!",
+    "dur": 2.102,
+    "rms_db": -8.33
+  },
+  {
+    "id": "s03_b0",
+    "scene": 3,
+    "beat": 0,
+    "speaker": "Commander",
+    "text": "IRONCLAW IS STREAMING STOLEN BRO DNA OVER THAT RADAR CORE!",
+    "tts_text": "Ironclaw is streaming stolen Bro D-N-A over that radar core!",
+    "dur": 3.459,
+    "rms_db": -7.54
+  },
+  {
+    "id": "s03_b1",
+    "scene": 3,
+    "beat": 1,
+    "speaker": "MacBrover",
+    "text": "GOOD NEWS: I BUILT A BOMB OUT OF A TURKEY AND THREE PAPERCLIPS.",
+    "tts_text": "Good news: I built a bomb out of a turkey and three paperclips.",
+    "dur": 4.465,
+    "rms_db": -9.03
+  },
+  {
+    "id": "s03_b2",
+    "scene": 3,
+    "beat": 2,
+    "speaker": "Commander",
+    "text": "THAT VIOLATES FOUR GENEVA CONVENTIONS. PROCEED IMMEDIATELY!",
+    "tts_text": "That violates four geneva conventions. Proceed immediately!",
+    "dur": 3.268,
+    "rms_db": -7.83
+  },
+  {
+    "id": "s04_b0",
+    "scene": 4,
+    "beat": 0,
+    "speaker": "General",
+    "text": "FOOLISH BROS! YOU ACTUALLY THOUGHT YOU COULD CRASH MY CONVOY?",
+    "tts_text": "Foolish Bros! You actually thought you could crash my convoy?",
+    "dur": 3.106,
+    "rms_db": -8.57
+  },
+  {
+    "id": "s04_b1",
+    "scene": 4,
+    "beat": 1,
+    "speaker": "General",
+    "text": "MEET IRON BOAR! EIGHT TONS OF ARMORED TWIN-TURRET ROAD RAGE!",
+    "tts_text": "Meet Iron boar! Eight tons of armored twin-turret road rage!",
+    "dur": 3.571,
+    "rms_db": -8.13
+  },
+  {
+    "id": "s04_b2",
+    "scene": 4,
+    "beat": 2,
+    "speaker": "Rambro",
+    "text": "NICE TRUCK. SHAME ABOUT ITS EXTENDED WARRANTY.",
+    "tts_text": "Nice truck. Shame about its extended warranty.",
+    "dur": 4.094,
+    "rms_db": -8.96
+  },
+  {
+    "id": "s05_b0",
+    "scene": 5,
+    "beat": 0,
+    "speaker": "General",
+    "text": "STOP BLOWING UP MY EXPENSIVE WATCHTOWERS, YOU MANIACS!",
+    "tts_text": "Stop blowing up my expensive watchtowers, you maniacs!",
+    "dur": 3.168,
+    "rms_db": -8.18
+  },
+  {
+    "id": "s05_b1",
+    "scene": 5,
+    "beat": 1,
+    "speaker": "Brode",
+    "text": "I PROMISE NOT TO BLOW THEM UP. I WILL JUST SLICE THEM IN HALF.",
+    "tts_text": "I promise not to blow them up. I will just slice them in half.",
+    "dur": 4.775,
+    "rms_db": -8.49
+  },
+  {
+    "id": "s05_b2",
+    "scene": 5,
+    "beat": 2,
+    "speaker": "General",
+    "text": "THAT IS EVEN WORSE FOR MY QUARTERLY BUDGET!!",
+    "tts_text": "That is even worse for my quarterly budget!",
+    "dur": 2.155,
+    "rms_db": -8.2
+  },
+  {
+    "id": "s06_b0",
+    "scene": 6,
+    "beat": 0,
+    "speaker": "General",
+    "text": "HA! GOOD LUCK SEEING MY SNIPERS IN PITCH BLACK DARKNESS!",
+    "tts_text": "Ha! Good luck seeing my snipers in pitch black darkness!",
+    "dur": 3.088,
+    "rms_db": -8.32
+  },
+  {
+    "id": "s06_b1",
+    "scene": 6,
+    "beat": 1,
+    "speaker": "Snibro",
+    "text": "GENIUS IDEA PUTTING GIANT GLOWING RED LASERS ON THEIR RIFLES.",
+    "tts_text": "Genius idea putting giant glowing red lasers on their rifles.",
+    "dur": 4.515,
+    "rms_db": -8.47
+  },
+  {
+    "id": "s06_b2",
+    "scene": 6,
+    "beat": 2,
+    "speaker": "General",
+    "text": "IT LOOKED COOL IN THE CATALOG, OKAY?!",
+    "tts_text": "It looked cool in the catalog, okay?!",
+    "dur": 2.133,
+    "rms_db": -8.23
+  },
+  {
+    "id": "s07_b0",
+    "scene": 7,
+    "beat": 0,
+    "speaker": "Ash",
+    "text": "WHOA! FOUR HUNDRED RED BARRELS STACKED NEXT TO A CAMPFIRE?",
+    "tts_text": "Whoa! Four hundred red barrels stacked next to a campfire?",
+    "dur": 4.556,
+    "rms_db": -9.29
+  },
+  {
+    "id": "s07_b1",
+    "scene": 7,
+    "beat": 1,
+    "speaker": "General",
+    "text": "PLEASE DO NOT SHOOT THOSE. MY INSURANCE WILL NOT PAY OUT!",
+    "tts_text": "Please do not shoot those. My insurance will not pay out!",
+    "dur": 2.763,
+    "rms_db": -8.2
+  },
+  {
+    "id": "s07_b2",
+    "scene": 7,
+    "beat": 2,
+    "speaker": "Ash",
+    "text": "GROOVY. TIME TO FILE A CLAIM WITH MY BOOMSTICK.",
+    "tts_text": "Groovy. Time to file a claim with my boomstick.",
+    "dur": 3.894,
+    "rms_db": -9.14
+  },
+  {
+    "id": "s08_b0",
+    "scene": 8,
+    "beat": 0,
+    "speaker": "Commander",
+    "text": "WE CORNERED IRONCLAW AT THE RIVER HELIPAD! MOVE IN!",
+    "tts_text": "We cornered Ironclaw at the river helipad! Move in!",
+    "dur": 2.612,
+    "rms_db": -7.99
+  },
+  {
+    "id": "s08_b1",
+    "scene": 8,
+    "beat": 1,
+    "speaker": "General",
+    "text": "TOO LATE! MY CAPTIVE BROS ARE ALREADY PACKED FOR SKI SEASON!",
+    "tts_text": "Too late! My captive Bros are already packed for ski season!",
+    "dur": 3.396,
+    "rms_db": -8.4
+  },
+  {
+    "id": "s08_b2",
+    "scene": 8,
+    "beat": 2,
+    "speaker": "Commander",
+    "text": "HE IS TAKING THEM NORTH! BREACH THAT GARRISON NOW!",
+    "tts_text": "He is taking them north! Breach that garrison now!",
+    "dur": 2.579,
+    "rms_db": -8.09
+  },
+  {
+    "id": "s09_b0",
+    "scene": 9,
+    "beat": 0,
+    "speaker": "General",
+    "text": "CURSE YOU! THE DNA CARGO IS AIRBORNE \u2014 NEXT STOP, IRON PEAK!",
+    "tts_text": "Curse you! The D-N-A cargo is airborne, next stop, Iron Peak!",
+    "dur": 3.379,
+    "rms_db": -8.34
+  },
+  {
+    "id": "s09_b1",
+    "scene": 9,
+    "beat": 1,
+    "speaker": "General",
+    "text": "VIPER WAR-CHOPPER! SHRED THESE JUNGLE RATS WHILE I ESCAPE!",
+    "tts_text": "Viper war-chopper! Shred these jungle rats while I escape!",
+    "dur": 3.067,
+    "rms_db": -8.33
+  },
+  {
+    "id": "s09_b2",
+    "scene": 9,
+    "beat": 2,
+    "speaker": "Rambro",
+    "text": "PHASE ONE ENDS HERE. BRING DOWN THAT CHOPPER AND PACK A PARKA!",
+    "tts_text": "Phase one ends here. Bring down that chopper and pack a parka!",
+    "dur": 5.306,
+    "rms_db": -8.85
+  },
+  {
+    "id": "s10_b0",
+    "scene": 10,
+    "beat": 0,
+    "speaker": "Commander",
+    "text": "WELCOME TO IRON PEAK! ZERO JUNGLE GRUNTS LEFT \u2014 ALL ARCTIC ELITES!",
+    "tts_text": "Welcome to Iron Peak! Zero jungle grunts left, all arctic elites!",
+    "dur": 3.541,
+    "rms_db": -7.88
+  },
+  {
+    "id": "s10_b1",
+    "scene": 10,
+    "beat": 1,
+    "speaker": "General",
+    "text": "YOUR HEROES ARE FROZEN LIKE POPSICLES! MEET MY CRYO TROOPERS!",
+    "tts_text": "Your heroes are frozen like popsicles! Meet my Cryo troopers!",
+    "dur": 3.425,
+    "rms_db": -8.26
+  },
+  {
+    "id": "s10_b2",
+    "scene": 10,
+    "beat": 2,
+    "speaker": "Commando",
+    "text": "ICE TO SEE YOU, IRONCLAW. TIME TO THAW OUT SOME DEMOCRACY!",
+    "tts_text": "Ice to see you, Ironclaw. Time to thaw out some democracy!",
+    "dur": 4.698,
+    "rms_db": -8.78
+  },
+  {
+    "id": "s11_b0",
+    "scene": 11,
+    "beat": 0,
+    "speaker": "Commander",
+    "text": "WATCH OUT FOR CRYO JUGGERNAUTS! ONE HIT FREEZES YOUR BOOTS!",
+    "tts_text": "Watch out for Cryo juggernauts! One hit freezes your boots!",
+    "dur": 3.18,
+    "rms_db": -7.9
+  },
+  {
+    "id": "s11_b1",
+    "scene": 11,
+    "beat": 1,
+    "speaker": "Ash",
+    "text": "I BROUGHT MOLOTOVS AND A CHAINSAW. I AM MY OWN SPACE HEATER.",
+    "tts_text": "I brought molotovs and a chainsaw. I am my own space heater.",
+    "dur": 4.781,
+    "rms_db": -8.69
+  },
+  {
+    "id": "s11_b2",
+    "scene": 11,
+    "beat": 2,
+    "speaker": "Commander",
+    "text": "MELT THOSE BUNKERS DOWN TO BEDROCK, SOLDIER.",
+    "tts_text": "Melt those bunkers down to bedrock, soldier.",
+    "dur": 2.333,
+    "rms_db": -7.73
+  },
+  {
+    "id": "s12_b0",
+    "scene": 12,
+    "beat": 0,
+    "speaker": "General",
+    "text": "NOBODY ESCAPES MY ALPINE GULAG! ALSO WE HAVE SKI SAPPERS!",
+    "tts_text": "Nobody escapes my alpine gulag! Also we have ski sappers!",
+    "dur": 3.089,
+    "rms_db": -8.1
+  },
+  {
+    "id": "s12_b1",
+    "scene": 12,
+    "beat": 1,
+    "speaker": "MacBrover",
+    "text": "SUICIDE BOMBERS ON ROCKET SKIS? WHO PASSED YOUR SAFETY AUDIT?!",
+    "tts_text": "Suicide bombers on rocket skis? Who passed your safety audit?!",
+    "dur": 4.645,
+    "rms_db": -8.99
+  },
+  {
+    "id": "s12_b2",
+    "scene": 12,
+    "beat": 2,
+    "speaker": "General",
+    "text": "I FIRED THE SAFETY AUDITOR! OUT OF A CANNON!",
+    "tts_text": "I fired the safety auditor! Out of a cannon!",
+    "dur": 2.329,
+    "rms_db": -8.35
+  },
+  {
+    "id": "s13_b0",
+    "scene": 13,
+    "beat": 0,
+    "speaker": "General",
+    "text": "YOU CALL THAT STEALTH?! YOU BLEW UP HALF THE MOUNTAIN!",
+    "tts_text": "You call that stealth?! You blew up half the mountain!",
+    "dur": 2.735,
+    "rms_db": -9.06
+  },
+  {
+    "id": "s13_b1",
+    "scene": 13,
+    "beat": 1,
+    "speaker": "Snibro",
+    "text": "NOBODY CAN SPOT YOU IF THERE IS NO MOUNTAIN LEFT TO STAND ON.",
+    "tts_text": "Nobody can spot you if there is no mountain left to stand on.",
+    "dur": 4.311,
+    "rms_db": -8.95
+  },
+  {
+    "id": "s13_b2",
+    "scene": 13,
+    "beat": 2,
+    "speaker": "General",
+    "text": "RELEASE THE ARCTIC CYBER-WOLVES! BITE THEIR FACES OFF!",
+    "tts_text": "Release the arctic cyber-wolves! Bite their faces off!",
+    "dur": 3.073,
+    "rms_db": -8.43
+  },
+  {
+    "id": "s14_b0",
+    "scene": 14,
+    "beat": 0,
+    "speaker": "General",
+    "text": "ENJOY THE FROSTBITE, MEATHEADS! YOU ARE OUT OF SNOWBALLS!",
+    "tts_text": "Enjoy the frostbite, meatheads! You are out of snowballs!",
+    "dur": 3.086,
+    "rms_db": -8.27
+  },
+  {
+    "id": "s14_b1",
+    "scene": 14,
+    "beat": 1,
+    "speaker": "General",
+    "text": "IRONCLAD TANK MK-IV! TURN THESE HEROES INTO FROZEN ROADKILL!",
+    "tts_text": "Ironclad tank Mark Four! Turn these heroes into frozen roadkill!",
+    "dur": 3.675,
+    "rms_db": -8.11
+  },
+  {
+    "id": "s14_b2",
+    "scene": 14,
+    "beat": 2,
+    "speaker": "Commando",
+    "text": "BIG TANK. BIGGER CRATER. LET US SEE IF IT CAN SWIM IN GRAVEL!",
+    "tts_text": "Big tank. Bigger crater. Let us see if it can swim in gravel!",
+    "dur": 4.897,
+    "rms_db": -9.11
+  },
+  {
+    "id": "s15_b0",
+    "scene": 15,
+    "beat": 0,
+    "speaker": "General",
+    "text": "ALPINE SNIPERS! SHOOT THEM! AND CANCEL MY DENTAL APPOINTMENT!",
+    "tts_text": "Alpine snipers! Shoot them! And cancel my dental appointment!",
+    "dur": 3.183,
+    "rms_db": -8.48
+  },
+  {
+    "id": "s15_b1",
+    "scene": 15,
+    "beat": 1,
+    "speaker": "Brode",
+    "text": "DON'T WORRY, GENERAL. I WILL DEFLECT YOUR BULLETS BACK FOR FREE.",
+    "tts_text": "Don't worry, General. I will deflect your bullets back for free.",
+    "dur": 4.634,
+    "rms_db": -8.63
+  },
+  {
+    "id": "s15_b2",
+    "scene": 15,
+    "beat": 2,
+    "speaker": "General",
+    "text": "WHO BRINGS A KATANA TO AN ARCTIC BLIZZARD?!",
+    "tts_text": "Who brings a katana to an arctic blizzard?!",
+    "dur": 2.278,
+    "rms_db": -8.3
+  },
+  {
+    "id": "s16_b0",
+    "scene": 16,
+    "beat": 0,
+    "speaker": "Commander",
+    "text": "MINUS FORTY DEGREES! ARCTIC WOLVES AND SEARCHLIGHTS EVERYWHERE!",
+    "tts_text": "Minus forty degrees! Arctic wolves and searchlights everywhere!",
+    "dur": 3.396,
+    "rms_db": -7.57
+  },
+  {
+    "id": "s16_b1",
+    "scene": 16,
+    "beat": 1,
+    "speaker": "Rambro",
+    "text": "GOOD THING MY SLEEVELESS TANK TOP IS POWERED BY PURE RAGE.",
+    "tts_text": "Good thing my sleeveless tank top is powered by pure rage.",
+    "dur": 5.034,
+    "rms_db": -8.68
+  },
+  {
+    "id": "s16_b2",
+    "scene": 16,
+    "beat": 2,
+    "speaker": "Commander",
+    "text": "MEDIC SAYS YOU HAVE HYPOTHERMIA. KEEP SHOOTING ANYWAY.",
+    "tts_text": "Medic says you have hypothermia. Keep shooting anyway.",
+    "dur": 3.057,
+    "rms_db": -7.79
+  },
+  {
+    "id": "s17_b0",
+    "scene": 17,
+    "beat": 0,
+    "speaker": "MacBrover",
+    "text": "A MOUNTAIN MUNITIONS CACHE BUILT ON AN UNSTABLE GLACIER!",
+    "tts_text": "A mountain munitions cache built on an unstable glacier!",
+    "dur": 4.212,
+    "rms_db": -8.61
+  },
+  {
+    "id": "s17_b1",
+    "scene": 17,
+    "beat": 1,
+    "speaker": "General",
+    "text": "DO NOT EVEN SNEEZE NEAR THOSE TNT CRATES, YOU LUNATIC!",
+    "tts_text": "Do not even sneeze near those tnt crates, you lunatic!",
+    "dur": 2.766,
+    "rms_db": -8.06
+  },
+  {
+    "id": "s17_b2",
+    "scene": 17,
+    "beat": 2,
+    "speaker": "MacBrover",
+    "text": "ACHOO. OOPS, THAT WAS STICKY DYNAMITE.",
+    "tts_text": "Achoo. Oops, that was sticky dynamite.",
+    "dur": 2.862,
+    "rms_db": -9.3
+  },
+  {
+    "id": "s18_b0",
+    "scene": 18,
+    "beat": 0,
+    "speaker": "Commander",
+    "text": "THE CRYO VAULT CORE IS RIGHT PAST THIS ALPINE FORTRESS!",
+    "tts_text": "The Cryo vault core is right past this alpine fortress!",
+    "dur": 2.97,
+    "rms_db": -7.66
+  },
+  {
+    "id": "s18_b1",
+    "scene": 18,
+    "beat": 1,
+    "speaker": "General",
+    "text": "HAHA! TOO SLOW! MY CLONES JUST GRADUATED TO LIQUID FUEL!",
+    "tts_text": "Haha! Too slow! My clones just graduated to liquid fuel!",
+    "dur": 3.405,
+    "rms_db": -8.56
+  },
+  {
+    "id": "s18_b2",
+    "scene": 18,
+    "beat": 2,
+    "speaker": "Commander",
+    "text": "SMASH THE IRON WALL AND STOP THAT MADMAN!",
+    "tts_text": "Smash the Iron wall and stop that madman!",
+    "dur": 2.394,
+    "rms_db": -7.66
+  },
+  {
+    "id": "s19_b0",
+    "scene": 19,
+    "beat": 0,
+    "speaker": "General",
+    "text": "MY CRYO VAULT! NO MATTER \u2014 MY CLONE ARMY HEADS TO THE OIL RIGS!",
+    "tts_text": "My Cryo vault! No matter, my clone army heads to the oil rigs!",
+    "dur": 3.484,
+    "rms_db": -8.37
+  },
+  {
+    "id": "s19_b1",
+    "scene": 19,
+    "beat": 1,
+    "speaker": "General",
+    "text": "UNLEASH GLACIER DRILL-MECH AVALANCHE! DRILL THEM INTO POWDER!",
+    "tts_text": "Unleash glacier drill-mech Avalanche! Drill them into powder!",
+    "dur": 3.322,
+    "rms_db": -8.28
+  },
+  {
+    "id": "s19_b2",
+    "scene": 19,
+    "beat": 2,
+    "speaker": "Commando",
+    "text": "PHASE TWO CRUSHED! SCRAP THAT DRILL-MECH \u2014 NEXT STOP, THE HARBOR!",
+    "tts_text": "Phase two crushed! Scrap that drill-mech, next stop, the harbor!",
+    "dur": 5.319,
+    "rms_db": -8.97
+  },
+  {
+    "id": "s20_b0",
+    "scene": 20,
+    "beat": 0,
+    "speaker": "Commander",
+    "text": "MIDNIGHT REFINERY! IRONCLAW IS PUMPING NAPALM FOR HIS CLONE ARMY!",
+    "tts_text": "Midnight refinery! Ironclaw is pumping napalm for his clone army!",
+    "dur": 3.545,
+    "rms_db": -7.65
+  },
+  {
+    "id": "s20_b1",
+    "scene": 20,
+    "beat": 1,
+    "speaker": "General",
+    "text": "NO MORE SNOWMEN! SAY HELLO TO PYRO FLAMERS AND SAWBLADE DRONES!",
+    "tts_text": "No more snowmen! Say hello to pyro flamers and sawblade drones!",
+    "dur": 3.558,
+    "rms_db": -8.14
+  },
+  {
+    "id": "s20_b2",
+    "scene": 20,
+    "beat": 2,
+    "speaker": "Ash",
+    "text": "AN ENTIRE OIL RIG MADE OF FLAMMABLE FUEL? DO NOT MIND IF I DO!",
+    "tts_text": "An entire oil rig made of flammable fuel? Do not mind if I do!",
+    "dur": 4.989,
+    "rms_db": -8.65
+  },
+  {
+    "id": "s21_b0",
+    "scene": 21,
+    "beat": 0,
+    "speaker": "Commander",
+    "text": "DOCK BRUISERS PACK SHOTGUNS AND FLYING SAWBLADE DRONES OVERHEAD!",
+    "tts_text": "Dock bruisers pack shotguns and flying sawblade drones overhead!",
+    "dur": 3.77,
+    "rms_db": -7.62
+  },
+  {
+    "id": "s21_b1",
+    "scene": 21,
+    "beat": 1,
+    "speaker": "Rambro",
+    "text": "FLYING CHAINSAWS? SOUNDS LIKE TUESDAY IN THE BRO SQUAD.",
+    "tts_text": "Flying chainsaws? Sounds like tuesday in the Bro squad.",
+    "dur": 4.892,
+    "rms_db": -8.59
+  },
+  {
+    "id": "s21_b2",
+    "scene": 21,
+    "beat": 2,
+    "speaker": "Commander",
+    "text": "WATCH THE SKY AND LEAVE ZERO PIPELINES INTACT!",
+    "tts_text": "Watch the sky and leave zero pipelines intact!",
+    "dur": 2.719,
+    "rms_db": -7.65
+  },
+  {
+    "id": "s22_b0",
+    "scene": 22,
+    "beat": 0,
+    "speaker": "General",
+    "text": "YOUR CAPTIVE BROS ARE NOW WORKING UNPAID OVERTIME ON MY DOCKS!",
+    "tts_text": "Your captive Bros are now working unpaid overtime on my docks!",
+    "dur": 3.732,
+    "rms_db": -8.57
+  },
+  {
+    "id": "s22_b1",
+    "scene": 22,
+    "beat": 1,
+    "speaker": "Brode",
+    "text": "UNPAID OVERTIME? NOW THIS IS TRULY PERSONAL.",
+    "tts_text": "Unpaid overtime? Now this is truly personal.",
+    "dur": 3.569,
+    "rms_db": -8.61
+  },
+  {
+    "id": "s22_b2",
+    "scene": 22,
+    "beat": 2,
+    "speaker": "General",
+    "text": "PYRO FLAMERS! ROAST THE UNION REPRESENTATIVE!",
+    "tts_text": "Pyro flamers! Roast the union representative!",
+    "dur": 2.693,
+    "rms_db": -8.75
+  },
+  {
+    "id": "s23_b0",
+    "scene": 23,
+    "beat": 0,
+    "speaker": "Commander",
+    "text": "BLOW THE REFINERY REACTOR CORE TO STARVE IRONCLAW'S FLEET!",
+    "tts_text": "Blow the refinery reactor core to starve Ironclaw's fleet!",
+    "dur": 3.236,
+    "rms_db": -7.63
+  },
+  {
+    "id": "s23_b1",
+    "scene": 23,
+    "beat": 1,
+    "speaker": "MacBrover",
+    "text": "WARNING: BLOWING THAT REACTOR MAY CAUSE MINOR ENVIRONMENTAL FINES.",
+    "tts_text": "Warning: blowing that reactor may cause minor environmental fines.",
+    "dur": 4.961,
+    "rms_db": -8.87
+  },
+  {
+    "id": "s23_b2",
+    "scene": 23,
+    "beat": 2,
+    "speaker": "Commander",
+    "text": "WE WILL PAY IT IN FREEDOM. DETONATE EVERYTHING!",
+    "tts_text": "We will pay it in freedom. Detonate everything!",
+    "dur": 2.554,
+    "rms_db": -8.04
+  },
+  {
+    "id": "s24_b0",
+    "scene": 24,
+    "beat": 0,
+    "speaker": "General",
+    "text": "WELCOME TO MY HARBOR BARBECUE! HOPE YOU LIKE EXTRA CRISPY!",
+    "tts_text": "Welcome to my harbor barbecue! Hope you like extra crispy!",
+    "dur": 2.977,
+    "rms_db": -8.53
+  },
+  {
+    "id": "s24_b1",
+    "scene": 24,
+    "beat": 1,
+    "speaker": "General",
+    "text": "FLAME-BARGE DESTROYER! TORCH EVERY LAST SQUARE INCH OF THIS PIER!",
+    "tts_text": "Flame Barge destroyer! Torch every last square inch of this pier!",
+    "dur": 3.59,
+    "rms_db": -8.18
+  },
+  {
+    "id": "s24_b2",
+    "scene": 24,
+    "beat": 2,
+    "speaker": "Ash",
+    "text": "FIGHT FIRE WITH SHOTGUNS AND CHAINSAWS. LET US COOK!",
+    "tts_text": "Fight fire with shotguns and chainsaws. Let us cook!",
+    "dur": 4.382,
+    "rms_db": -8.9
+  },
+  {
+    "id": "s25_b0",
+    "scene": 25,
+    "beat": 0,
+    "speaker": "General",
+    "text": "MY OIL DERRICKS ARE FORTY FEET HIGH AND GUARDED BY THERMAL SNIPERS!",
+    "tts_text": "My oil derricks are forty feet high and guarded by thermal snipers!",
+    "dur": 3.446,
+    "rms_db": -8.1
+  },
+  {
+    "id": "s25_b1",
+    "scene": 25,
+    "beat": 1,
+    "speaker": "Snibro",
+    "text": "TALLER TOWERS JUST MEAN FUNNIER FALLS WHEN I SHOOT THE SUPPORTS.",
+    "tts_text": "Taller towers just mean funnier falls when I shoot the supports.",
+    "dur": 4.539,
+    "rms_db": -8.74
+  },
+  {
+    "id": "s25_b2",
+    "scene": 25,
+    "beat": 2,
+    "speaker": "General",
+    "text": "SOMEONE GET MY LAWYER ON THE RADIO!!",
+    "tts_text": "Someone get my lawyer on the radio!",
+    "dur": 2.054,
+    "rms_db": -8.22
+  },
+  {
+    "id": "s26_b0",
+    "scene": 26,
+    "beat": 0,
+    "speaker": "Commander",
+    "text": "POWER GRID IS DOWN! ONLY MUZZLE FLASHES AND NAPALM LIGHT THE WAY!",
+    "tts_text": "Power grid is down! Only muzzle flashes and napalm light the way!",
+    "dur": 3.506,
+    "rms_db": -7.57
+  },
+  {
+    "id": "s26_b1",
+    "scene": 26,
+    "beat": 1,
+    "speaker": "Commando",
+    "text": "EXCELLENT. MY HOMING ROCKETS DO NOT NEED NIGHT VISION.",
+    "tts_text": "Excellent. My homing rockets do not need night vision.",
+    "dur": 4.609,
+    "rms_db": -8.99
+  },
+  {
+    "id": "s26_b2",
+    "scene": 26,
+    "beat": 2,
+    "speaker": "Commander",
+    "text": "LIGHT UP THE HARBOR LIKE THE FOURTH OF JULY!",
+    "tts_text": "Light up the harbor like the fourth of july!",
+    "dur": 2.193,
+    "rms_db": -7.8
+  },
+  {
+    "id": "s27_b0",
+    "scene": 27,
+    "beat": 0,
+    "speaker": "General",
+    "text": "THAT STORAGE YARD HOLDS TEN MILLION DOLLARS OF PURE NAPALM!",
+    "tts_text": "That storage yard holds ten million dollars of pure napalm!",
+    "dur": 2.886,
+    "rms_db": -8.35
+  },
+  {
+    "id": "s27_b1",
+    "scene": 27,
+    "beat": 1,
+    "speaker": "Rambro",
+    "text": "SOUNDS LIKE A TEN MILLION DOLLAR FIREWORK SHOW TO ME.",
+    "tts_text": "Sounds like a ten million dollar firework show to me.",
+    "dur": 4.636,
+    "rms_db": -8.41
+  },
+  {
+    "id": "s27_b2",
+    "scene": 27,
+    "beat": 2,
+    "speaker": "General",
+    "text": "MY SHAREHOLDERS ARE GOING TO SKIN ME ALIVE!!",
+    "tts_text": "My shareholders are going to skin me alive!",
+    "dur": 2.409,
+    "rms_db": -8.26
+  },
+  {
+    "id": "s28_b0",
+    "scene": 28,
+    "beat": 0,
+    "speaker": "Commander",
+    "text": "THE HARBOR IS IN FLAMES! IRONCLAW IS LAUNCHING HIS FLAGSHIP!",
+    "tts_text": "The harbor is in flames! Ironclaw is launching his flagship!",
+    "dur": 2.924,
+    "rms_db": -7.68
+  },
+  {
+    "id": "s28_b1",
+    "scene": 28,
+    "beat": 1,
+    "speaker": "General",
+    "text": "MORE DRONES! MORE NAPALM! NOBODY TOUCHES MY SKY DECK!",
+    "tts_text": "More drones! More napalm! Nobody touches my sky deck!",
+    "dur": 3.253,
+    "rms_db": -8.81
+  },
+  {
+    "id": "s28_b2",
+    "scene": 28,
+    "beat": 2,
+    "speaker": "Commander",
+    "text": "PUNCH THROUGH THE BREAKWATER \u2014 HE HAS NOWHERE LEFT TO RUN!",
+    "tts_text": "Punch through the breakwater, he has nowhere left to run!",
+    "dur": 2.881,
+    "rms_db": -7.61
+  },
+  {
+    "id": "s29_b0",
+    "scene": 29,
+    "beat": 0,
+    "speaker": "General",
+    "text": "MY GLORIOUS OIL RIG! FINE \u2014 I RETREAT TO MY VOLCANIC CITADEL!",
+    "tts_text": "My glorious oil rig! Fine, I retreat to my volcanic Citadel!",
+    "dur": 3.419,
+    "rms_db": -8.15
+  },
+  {
+    "id": "s29_b1",
+    "scene": 29,
+    "beat": 1,
+    "speaker": "General",
+    "text": "APOCALYPSE GUNSHIP MK-II! FLATTEN THESE FLEAS BEFORE I REACH THE LAVA!",
+    "tts_text": "Apocalypse gunship Mark Two! Flatten these fleas before I reach the lava!",
+    "dur": 4.161,
+    "rms_db": -8.45
+  },
+  {
+    "id": "s29_b2",
+    "scene": 29,
+    "beat": 2,
+    "speaker": "Ash",
+    "text": "PHASE THREE DONE! DROP THAT GUNSHIP \u2014 WE ARE GOING VOLCANO HUNTING!",
+    "tts_text": "Phase three done! Drop that gunship, we are going volcano hunting!",
+    "dur": 5.293,
+    "rms_db": -9.09
+  },
+  {
+    "id": "s30_b0",
+    "scene": 30,
+    "beat": 0,
+    "speaker": "Commander",
+    "text": "THE VOLCANIC CITADEL! IRONCLAW'S EVIL CLONE FACTORY IS ONLINE!",
+    "tts_text": "The volcanic Citadel! Ironclaw's evil clone factory is online!",
+    "dur": 3.621,
+    "rms_db": -7.68
+  },
+  {
+    "id": "s30_b1",
+    "scene": 30,
+    "beat": 1,
+    "speaker": "General",
+    "text": "BEHOLD CYBER COMMANDOS, PLASMA TERMINATORS, AND HELLHOUND MECHS!",
+    "tts_text": "Behold cyber commandos, plasma terminators, and hellhound Mechs!",
+    "dur": 3.654,
+    "rms_db": -8.09
+  },
+  {
+    "id": "s30_b2",
+    "scene": 30,
+    "beat": 2,
+    "speaker": "Rambro",
+    "text": "CHEAP KNOCKOFF CLONES NEVER BEAT THE ORIGINALS. LOCK AND LOAD!",
+    "tts_text": "Cheap knockoff clones never beat the originals. Lock and load!",
+    "dur": 5.494,
+    "rms_db": -8.79
+  },
+  {
+    "id": "s31_b0",
+    "scene": 31,
+    "beat": 0,
+    "speaker": "General",
+    "text": "MY PLASMA TERMINATORS VAPORIZE COVER IN ONE SHOT! SURRENDER!",
+    "tts_text": "My plasma terminators vaporize cover in one shot! Surrender!",
+    "dur": 3.106,
+    "rms_db": -8.12
+  },
+  {
+    "id": "s31_b1",
+    "scene": 31,
+    "beat": 1,
+    "speaker": "Commando",
+    "text": "COVER IS FOR COWARDS. REAL BROS FACE-TANK WITH ROCKETS.",
+    "tts_text": "Cover is for cowards. Real Bros face-tank with rockets.",
+    "dur": 4.691,
+    "rms_db": -8.97
+  },
+  {
+    "id": "s31_b2",
+    "scene": 31,
+    "beat": 2,
+    "speaker": "General",
+    "text": "HOW ARE YOU STILL ALIVE?!",
+    "tts_text": "How are you still alive?!",
+    "dur": 1.404,
+    "rms_db": -8.61
+  },
+  {
+    "id": "s32_b0",
+    "scene": 32,
+    "beat": 0,
+    "speaker": "Commander",
+    "text": "LAST BATCH OF CAPTIVE BROS IS HELD DEEP IN THE LAVA DUNGEONS!",
+    "tts_text": "Last batch of captive Bros is held deep in the lava dungeons!",
+    "dur": 3.548,
+    "rms_db": -7.56
+  },
+  {
+    "id": "s32_b1",
+    "scene": 32,
+    "beat": 1,
+    "speaker": "Rambro",
+    "text": "NOBODY LOCKS MY SQUAD IN A VOLCANO WITHOUT A RETURN RECEIPT.",
+    "tts_text": "Nobody locks my squad in a volcano without a return receipt.",
+    "dur": 5.231,
+    "rms_db": -8.73
+  },
+  {
+    "id": "s32_b2",
+    "scene": 32,
+    "beat": 2,
+    "speaker": "Commander",
+    "text": "SMASH EVERY CAGE AND BRING EVERY BRO HOME!",
+    "tts_text": "Smash every cage and bring every Bro home!",
+    "dur": 2.302,
+    "rms_db": -7.61
+  },
+  {
+    "id": "s33_b0",
+    "scene": 33,
+    "beat": 0,
+    "speaker": "MacBrover",
+    "text": "FOUND IRONCLAW'S CLONING MAINFRAME! PASSWORD WAS 'EVIL123'!",
+    "tts_text": "Found Ironclaw's cloning mainframe! Password was 'EVIL123'!",
+    "dur": 5.198,
+    "rms_db": -8.41
+  },
+  {
+    "id": "s33_b1",
+    "scene": 33,
+    "beat": 1,
+    "speaker": "General",
+    "text": "HEY! IT IS HARD TO REMEMBER PASSWORDS WHEN YOU ARE BUSY CONQUERING!",
+    "tts_text": "Hey! It is hard to remember passwords when you are busy conquering!",
+    "dur": 3.575,
+    "rms_db": -8.34
+  },
+  {
+    "id": "s33_b2",
+    "scene": 33,
+    "beat": 2,
+    "speaker": "MacBrover",
+    "text": "DELETING YOUR DATABASE WITH TEN POUNDS OF C4 RIGHT NOW.",
+    "tts_text": "Deleting your database with ten pounds of C-4 right now.",
+    "dur": 4.319,
+    "rms_db": -8.62
+  },
+  {
+    "id": "s34_b0",
+    "scene": 34,
+    "beat": 0,
+    "speaker": "General",
+    "text": "IMPOSSIBLE! NOBODY BREACHES MY VOLCANO AND LIVES TO BRAG!",
+    "tts_text": "Impossible! Nobody breaches my volcano and lives to brag!",
+    "dur": 3.249,
+    "rms_db": -8.48
+  },
+  {
+    "id": "s34_b1",
+    "scene": 34,
+    "beat": 1,
+    "speaker": "General",
+    "text": "SIEGE RAIL-CANNON GOLIATH! VAPORIZE THESE PESTS INTO STARDUST!",
+    "tts_text": "Siege rail-cannon Goliath! Vaporize these pests into stardust!",
+    "dur": 3.579,
+    "rms_db": -8.2
+  },
+  {
+    "id": "s34_b2",
+    "scene": 34,
+    "beat": 2,
+    "speaker": "Snibro",
+    "text": "CUTE RAILGUN. CALLING IN AN ORBITAL AIRSTRIKE ON ITS FOREHEAD.",
+    "tts_text": "Cute railgun. Calling in an orbital airstrike on its forehead.",
+    "dur": 4.443,
+    "rms_db": -9.35
+  },
+  {
+    "id": "s35_b0",
+    "scene": 35,
+    "beat": 0,
+    "speaker": "General",
+    "text": "MY RAILGUN SNIPERS SHOOT STRAIGHT THROUGH SOLID WALLS! GOOD LUCK!",
+    "tts_text": "My railgun snipers shoot straight through solid walls! Good luck!",
+    "dur": 3.494,
+    "rms_db": -8.42
+  },
+  {
+    "id": "s35_b1",
+    "scene": 35,
+    "beat": 1,
+    "speaker": "Brode",
+    "text": "WALLS ONLY SLOW ME DOWN ANYWAY. DASH-SLASH ENGAGED.",
+    "tts_text": "Walls only slow me down anyway. Dash-slash engaged.",
+    "dur": 4.167,
+    "rms_db": -8.49
+  },
+  {
+    "id": "s35_b2",
+    "scene": 35,
+    "beat": 2,
+    "speaker": "General",
+    "text": "STOP MOVING SO FAST, MY CYBORG EYE IS GETTING DIZZY!!",
+    "tts_text": "Stop moving so fast, my cyborg eye is getting dizzy!",
+    "dur": 2.81,
+    "rms_db": -8.35
+  },
+  {
+    "id": "s36_b0",
+    "scene": 36,
+    "beat": 0,
+    "speaker": "General",
+    "text": "DARKNESS FALLS! LAVA KAMIKAZE DROIDS AND HELLHOUNDS \u2014 ATTACK!",
+    "tts_text": "Darkness falls! Lava kamikaze droids and hellhounds, attack!",
+    "dur": 3.475,
+    "rms_db": -8.24
+  },
+  {
+    "id": "s36_b1",
+    "scene": 36,
+    "beat": 1,
+    "speaker": "Ash",
+    "text": "ROBOT DOGS AND SUICIDE TOASTERS? MY CHAINSAW IS HUNGRY.",
+    "tts_text": "Robot dogs and suicide toasters? My chainsaw is hungry.",
+    "dur": 4.599,
+    "rms_db": -8.55
+  },
+  {
+    "id": "s36_b2",
+    "scene": 36,
+    "beat": 2,
+    "speaker": "General",
+    "text": "THOSE TOASTERS COST TWO MILLION DOLLARS EACH!!",
+    "tts_text": "Those toasters cost two million dollars each!",
+    "dur": 2.405,
+    "rms_db": -8.25
+  },
+  {
+    "id": "s37_b0",
+    "scene": 37,
+    "beat": 0,
+    "speaker": "Commando",
+    "text": "FOUND YOUR SECRET WARHEAD VAULT, IRONCLAW! NICE DECOR!",
+    "tts_text": "Found your secret warhead vault, Ironclaw! Nice decor!",
+    "dur": 4.694,
+    "rms_db": -8.59
+  },
+  {
+    "id": "s37_b1",
+    "scene": 37,
+    "beat": 1,
+    "speaker": "General",
+    "text": "WAIT! IF YOU BLOW THAT ARMORY THE ENTIRE VOLCANO WILL ERUPT!",
+    "tts_text": "Wait! If you blow that armory the entire volcano will erupt!",
+    "dur": 3.322,
+    "rms_db": -8.33
+  },
+  {
+    "id": "s37_b2",
+    "scene": 37,
+    "beat": 2,
+    "speaker": "Commando",
+    "text": "PROMISE? BECAUSE THAT WOULD MAKE AN AWESOME FINALE!",
+    "tts_text": "Promise? Because that would make an awesome finale!",
+    "dur": 4.293,
+    "rms_db": -9.38
+  },
+  {
+    "id": "s38_b0",
+    "scene": 38,
+    "beat": 0,
+    "speaker": "Commander",
+    "text": "THIS IS IT! ONE LAST GARRISON BEFORE IRONCLAW'S THRONE CRATER!",
+    "tts_text": "This is it! One last garrison before Ironclaw's throne crater!",
+    "dur": 3.49,
+    "rms_db": -7.8
+  },
+  {
+    "id": "s38_b1",
+    "scene": 38,
+    "beat": 1,
+    "speaker": "General",
+    "text": "NO MORE RUNNING! STEP INTO MY CRATER AND MEET YOUR DOOM!",
+    "tts_text": "No more running! Step into my crater and meet your doom!",
+    "dur": 2.96,
+    "rms_db": -8.2
+  },
+  {
+    "id": "s38_b2",
+    "scene": 38,
+    "beat": 2,
+    "speaker": "Commander",
+    "text": "GIVE HIM EVERYTHING WE HAVE GOT, BROS! FOR FREEDOM!!",
+    "tts_text": "Give him everything we have got, Bros! For freedom!",
+    "dur": 2.878,
+    "rms_db": -8.21
+  },
+  {
+    "id": "s39_b0",
+    "scene": 39,
+    "beat": 0,
+    "speaker": "General",
+    "text": "ENOUGH GAMES! FOUR ACTS OF PROPERTY DAMAGE END RIGHT HERE!",
+    "tts_text": "Enough games! Four acts of property damage end right here!",
+    "dur": 3.084,
+    "rms_db": -8.45
+  },
+  {
+    "id": "s39_b1",
+    "scene": 39,
+    "beat": 1,
+    "speaker": "General",
+    "text": "WITNESS MY OMEGA-MECH DREADNOUGHT! BOW TO GENERAL IRONCLAW!",
+    "tts_text": "Witness my Omega Mech dreadnought! Bow to General Ironclaw!",
+    "dur": 3.142,
+    "rms_db": -8.4
+  },
+  {
+    "id": "s39_b2",
+    "scene": 39,
+    "beat": 2,
+    "speaker": "Rambro",
+    "text": "WE ONLY BOW TO ONE THING, TIN MAN: MAXIMUM EXPLOSIVE FREEDOM!",
+    "tts_text": "We only bow to one thing, tin man: maximum explosive freedom!",
+    "dur": 5.111,
+    "rms_db": -8.4
+  },
+  {
+    "id": "s40_b0",
+    "scene": 40,
+    "beat": 0,
+    "speaker": "Commander",
+    "text": "OMEGA-MECH DESTROYED! GENERAL IRONCLAW IS PURE SCRAP METAL!",
+    "tts_text": "Omega Mech destroyed! General Ironclaw is pure scrap metal!",
+    "dur": 3.288,
+    "rms_db": -7.61
+  },
+  {
+    "id": "s40_b1",
+    "scene": 40,
+    "beat": 1,
+    "speaker": "Rambro",
+    "text": "EVERY BRO IS FREE AND THE EVIL CLONE VOLCANO IS BLOWING SKY HIGH!",
+    "tts_text": "Every Bro is free and the evil clone volcano is blowing sky high!",
+    "dur": 5.552,
+    "rms_db": -8.32
+  },
+  {
+    "id": "s40_b2",
+    "scene": 40,
+    "beat": 2,
+    "speaker": "Rambro",
+    "text": "PUT ON YOUR SHADES, SQUAD. COOL GUYS NEVER LOOK AT EXPLOSIONS!",
+    "tts_text": "Put on your shades, squad. Cool guys never look at explosions!",
+    "dur": 5.331,
+    "rms_db": -8.64
+  }
+]

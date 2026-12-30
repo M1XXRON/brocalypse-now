@@ -1,0 +1,184 @@
+name: Build Windows, macOS & Linux Releases
+
+on:
+  workflow_dispatch:
+    inputs:
+      macos_arch:
+        description: "macOS target architecture"
+        required: true
+        default: "universal"
+        type: choice
+        options:
+          - universal
+          - arm64
+          - amd64
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    name: Windows x64 (Test + Package)
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch game assets
+        shell: pwsh
+        run: .\scripts\fetch_assets.ps1
+
+      - name: Install latest Odin compiler for Windows
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          $headers = @{ Authorization = "Bearer $env:GH_TOKEN"; "User-Agent" = "brocalypse-release" }
+          $release = Invoke-RestMethod -Uri "https://api.github.com/repos/odin-lang/Odin/releases/latest" -Headers $headers
+          $asset = $release.assets | Where-Object { $_.name -match "odin-windows-amd64.*\.zip$" } | Select-Object -First 1
+          if (-not $asset) { throw "Could not locate Windows amd64 Odin release zip" }
+          Write-Host "Downloading $($asset.name)..."
+          Invoke-WebRequest -Uri $asset.browser_download_url -OutFile "odin.zip"
+          Expand-Archive -Path "odin.zip" -DestinationPath "C:\OdinRoot" -Force
+          $odinExe = Get-ChildItem -Path "C:\OdinRoot" -Filter "odin.exe" -Recurse | Select-Object -First 1
+          $odinDir = $odinExe.DirectoryName
+          $raylibWin = Join-Path $odinDir "vendor\raylib\windows"
+          Add-Content -Path $env:GITHUB_PATH -Value $odinDir
+          Add-Content -Path $env:GITHUB_PATH -Value $raylibWin
+          & $odinExe.FullName version
+
+      - name: Run Odin unit tests on Windows (shared raylib)
+        shell: pwsh
+        run: odin test src -define:RAYLIB_SHARED=true
+
+      - name: Package Windows x64 release ZIP
+        shell: pwsh
+        run: .\package_windows.ps1
+
+      - name: Upload Windows x64 Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: BrocalypseNow-Windows-x64
+          path: dist/BrocalypseNow-Windows-x64.zip
+          retention-days: 30
+
+  build-macos:
+    name: macOS Universal2 (Test + Sign + Package)
+    runs-on: macos-14
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch game assets
+        run: |
+          chmod +x scripts/fetch_assets.sh
+          ./scripts/fetch_assets.sh
+
+      - name: Install latest Odin compiler for macOS
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          URL=$(curl -sSfL -H "Authorization: Bearer ${GH_TOKEN}" \
+            https://api.github.com/repos/odin-lang/Odin/releases/latest \
+            | grep -oE 'https://[^"]+odin-macos-arm64[^"]+\.tar\.gz' | head -n 1)
+          echo "Downloading ${URL}..."
+          curl -sSfL "${URL}" -o odin.tar.gz
+          mkdir -p "$HOME/odin"
+          tar -xzf odin.tar.gz -C "$HOME/odin"
+          ODIN_BIN=$(find "$HOME/odin" -maxdepth 3 -name "odin" -type f | head -n 1)
+          ODIN_DIR=$(dirname "${ODIN_BIN}")
+          echo "${ODIN_DIR}" >> "$GITHUB_PATH"
+          "${ODIN_BIN}" version
+
+      - name: Cross-check Windows & Linux targets + run macOS unit tests
+        run: |
+          odin check src -target:windows_amd64
+          odin check src -target:linux_amd64
+          odin test src
+
+      - name: Package Brocalypse Now.app, .dmg & .zip
+        run: |
+          chmod +x package_macos.sh build.sh
+          ARCH="${{ github.event.inputs.macos_arch || 'universal' }}"
+          ./package_macos.sh "${ARCH}"
+          codesign --verify --deep --strict "dist/Brocalypse Now.app"
+          ls -lh dist/
+
+      - name: Upload macOS Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: BrocalypseNow-macOS
+          path: |
+            dist/BrocalypseNow-macOS-*.dmg
+            dist/BrocalypseNow-macOS-*.zip
+          retention-days: 30
+
+  build-linux:
+    name: Linux x64 / SteamOS (Test + Package)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch game assets
+        run: |
+          chmod +x scripts/fetch_assets.sh
+          ./scripts/fetch_assets.sh
+
+      - name: Install Linux audio/X11/OpenGL dependencies & latest Odin
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libasound2-dev libx11-dev libxrandr-dev libxi-dev libgl1-mesa-dev libglu1-mesa-dev libxcursor-dev libxinerama-dev rsync
+          URL=$(curl -sSfL -H "Authorization: Bearer ${GH_TOKEN}" \
+            https://api.github.com/repos/odin-lang/Odin/releases/latest \
+            | grep -oE 'https://[^"]+odin-linux-amd64[^"]+\.tar\.gz' | head -n 1)
+          echo "Downloading ${URL}..."
+          curl -sSfL "${URL}" -o odin.tar.gz
+          mkdir -p "$HOME/odin"
+          tar -xzf odin.tar.gz -C "$HOME/odin"
+          ODIN_BIN=$(find "$HOME/odin" -maxdepth 3 -name "odin" -type f | head -n 1)
+          ODIN_DIR=$(dirname "${ODIN_BIN}")
+          echo "${ODIN_DIR}" >> "$GITHUB_PATH"
+          "${ODIN_BIN}" version
+
+      - name: Run Odin unit tests on Linux x64
+        run: odin test src
+
+      - name: Package Linux x64 / SteamOS tarball
+        run: |
+          chmod +x package_linux.sh
+          ./package_linux.sh
+          ls -lh dist/
+
+      - name: Upload Linux x64 Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: BrocalypseNow-Linux-x64
+          path: dist/BrocalypseNow-Linux-x64.tar.gz
+          retention-days: 30
+
+  publish-release:
+    name: Publish GitHub Release (on v* tag)
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [build-windows, build-macos, build-linux]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download all release artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: release-artifacts
+
+      - name: Attach Windows, macOS & Linux builds to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          overwrite_files: true
+          files: |
+            release-artifacts/BrocalypseNow-Windows-x64/*.zip
+            release-artifacts/BrocalypseNow-macOS/*.dmg
+            release-artifacts/BrocalypseNow-macOS/*.zip
+            release-artifacts/BrocalypseNow-Linux-x64/*.tar.gz

@@ -1,0 +1,17 @@
+name: Feature Request
+description: Suggest a new Bro, enemy, boss, graphics setting, or co-op improvement
+title: "[FEATURE] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Describe your idea
+      description: What would make BROCALYPSE NOW even more explosive?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Any references, mockups, or platform notes.

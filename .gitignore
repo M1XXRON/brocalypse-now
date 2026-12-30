@@ -1,0 +1,40 @@
+# Build outputs & compiled binaries
+*.exe
+*.pdb
+*.obj
+*.o
+*.a
+brocalypse_now
+build/
+dist/
+
+# Binary game assets (distributed via GitHub Releases; run ./scripts/fetch_assets.sh)
+assets/*
+!assets/README.md
+!assets/audio/
+assets/audio/*
+!assets/audio/README.md
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local saves, logs & autotest screenshots
+brocalypse_save.json
+autotest_*.png
+.DS_Store
+Thumbs.db
+
+# Optional proprietary Steamworks redistributables (never commit Valve SDK binaries)
+steam_api64.dll
+libsteam_api.dylib
+libsteam_api.so
+third_party/steamworks/redistributable_bin/
+
+# Local AI workspace configs & internal handoff notes
+.agents/
+GEMINI.md
+HANDOFF_ANTIGRAVITY.md
+HANDOFF_MACOS.md

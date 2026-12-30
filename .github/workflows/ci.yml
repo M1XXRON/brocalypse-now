@@ -1,0 +1,128 @@
+name: 3-OS Build & Test CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+jobs:
+  test-windows:
+    name: Windows x64 (Test + Benchmark)
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch game assets
+        shell: pwsh
+        run: .\scripts\fetch_assets.ps1
+
+      - name: Install latest Odin compiler
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          $headers = @{ Authorization = "Bearer $env:GH_TOKEN"; "User-Agent" = "brocalypse-ci" }
+          $release = Invoke-RestMethod -Uri "https://api.github.com/repos/odin-lang/Odin/releases/latest" -Headers $headers
+          $asset = $release.assets | Where-Object { $_.name -match "odin-windows-amd64.*\.zip$" } | Select-Object -First 1
+          if (-not $asset) { throw "Could not locate Windows amd64 Odin release zip" }
+          Write-Host "Downloading $($asset.name)..."
+          Invoke-WebRequest -Uri $asset.browser_download_url -OutFile "odin.zip"
+          Expand-Archive -Path "odin.zip" -DestinationPath "C:\OdinRoot" -Force
+          $odinExe = Get-ChildItem -Path "C:\OdinRoot" -Filter "odin.exe" -Recurse | Select-Object -First 1
+          $odinDir = $odinExe.DirectoryName
+          $raylibWin = Join-Path $odinDir "vendor\raylib\windows"
+          Add-Content -Path $env:GITHUB_PATH -Value $odinDir
+          Add-Content -Path $env:GITHUB_PATH -Value $raylibWin
+          & $odinExe.FullName version
+
+      - name: Run 19 Odin unit tests (shared raylib)
+        shell: pwsh
+        run: odin test src -define:RAYLIB_SHARED=true
+
+      - name: Build release & run headless benchmark
+        shell: pwsh
+        run: |
+          odin build src -o:speed -out:brocalypse_now.exe
+          .\brocalypse_now.exe --benchmark
+
+  test-macos:
+    name: macOS ARM64 (Cross-Check + Test + Benchmark)
+    runs-on: macos-14
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch game assets
+        run: |
+          chmod +x scripts/fetch_assets.sh
+          ./scripts/fetch_assets.sh
+
+      - name: Install latest Odin compiler
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          URL=$(curl -sSfL -H "Authorization: Bearer ${GH_TOKEN}" \
+            https://api.github.com/repos/odin-lang/Odin/releases/latest \
+            | grep -oE 'https://[^"]+odin-macos-arm64[^"]+\.tar\.gz' | head -n 1)
+          echo "Downloading ${URL}..."
+          curl -sSfL "${URL}" -o odin.tar.gz
+          mkdir -p "$HOME/odin"
+          tar -xzf odin.tar.gz -C "$HOME/odin"
+          ODIN_BIN=$(find "$HOME/odin" -maxdepth 3 -name "odin" -type f | head -n 1)
+          ODIN_DIR=$(dirname "${ODIN_BIN}")
+          echo "${ODIN_DIR}" >> "$GITHUB_PATH"
+          "${ODIN_BIN}" version
+
+      - name: Cross-check Windows & Linux targets + run 19 unit tests
+        run: |
+          odin check src -target:windows_amd64
+          odin check src -target:linux_amd64
+          odin test src
+
+      - name: Build release & run headless benchmark
+        run: |
+          chmod +x build.sh
+          ./build.sh release
+          ./brocalypse_now --benchmark
+
+  test-linux:
+    name: Linux x64 (Test + Benchmark)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch game assets
+        run: |
+          chmod +x scripts/fetch_assets.sh
+          ./scripts/fetch_assets.sh
+
+      - name: Install X11/OpenGL/ALSA dev libs & latest Odin
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libasound2-dev libx11-dev libxrandr-dev libxi-dev libgl1-mesa-dev libglu1-mesa-dev libxcursor-dev libxinerama-dev
+          URL=$(curl -sSfL -H "Authorization: Bearer ${GH_TOKEN}" \
+            https://api.github.com/repos/odin-lang/Odin/releases/latest \
+            | grep -oE 'https://[^"]+odin-linux-amd64[^"]+\.tar\.gz' | head -n 1)
+          echo "Downloading ${URL}..."
+          curl -sSfL "${URL}" -o odin.tar.gz
+          mkdir -p "$HOME/odin"
+          tar -xzf odin.tar.gz -C "$HOME/odin"
+          ODIN_BIN=$(find "$HOME/odin" -maxdepth 3 -name "odin" -type f | head -n 1)
+          ODIN_DIR=$(dirname "${ODIN_BIN}")
+          echo "${ODIN_DIR}" >> "$GITHUB_PATH"
+          "${ODIN_BIN}" version
+
+      - name: Run 19 Odin unit tests
+        run: odin test src
+
+      - name: Build release & run headless benchmark
+        run: |
+          chmod +x build.sh
+          ./build.sh release
+          ./brocalypse_now --benchmark

@@ -1,0 +1,32 @@
+# Normalize line endings across Windows, macOS, and Linux
+* text=auto
+
+# Shell scripts must keep LF
+*.sh text eol=lf
+
+# Windows scripts keep CRLF
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# Source code & documentation
+*.odin text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+
+# Binary assets (do not diff or rewrite line endings)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.icns binary
+*.wav binary
+*.ogg binary
+*.ttf binary
+*.otf binary
+*.aseprite binary
+*.zip binary
+*.dmg binary
+*.tar.gz binary

@@ -1,0 +1,36 @@
+name: Bug Report
+description: Report a crash, visual glitch, audio bug, or co-op issue in BROCALYPSE NOW
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Windows 10 / 11 (x64)
+        - Linux (Desktop x64)
+        - SteamOS (Steam Deck)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Game Version / Build
+      placeholder: "e.g. v1.0.0 release or local Odin build"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and steps to reproduce.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshots / Telemetry (F9) / Terminal Output
+      description: Optional screenshot or console output.
